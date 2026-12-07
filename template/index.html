@@ -8,6 +8,18 @@
   <link rel="stylesheet" type="text/css" href="$css$">
   $endfor$
   <style>
+    .recipe_main {
+      color: #595959;
+    }
+
+    .recipe-section-heading {
+      background-color: #f4f1ea;
+      color: #333333;
+      padding: 0.75rem 1rem;
+      text-align: left;
+      border-radius: 4px;
+    }
+
     .recipe_ingredients ul li {
       border-bottom: 0;
     }
@@ -65,8 +77,8 @@
       <!-- End of technical infos -->
       <div class="row">
         <!-- Ingredients -->
-        <div class="small-12 medium-4 columns recipe_ingredients">
-          <h3 class="titleBackGrey mb0">Ingredienser</h3>
+        <div class="small-12 large-4 columns recipe_ingredients">
+          <h3 class="titleBackGrey mb0 recipe-section-heading">Ingredienser</h3>
           $if(ingredients)$
           <ul>
             $for(ingredients)$
@@ -98,14 +110,14 @@
         </div>
         <!-- End of ingredients -->
         <!-- Instructions -->
-        <div class="small-12 medium-8 columns">
+        <div class="small-12 large-8 columns">
           $if(instructions)$
           <div id="preparation">
-            <h3 class="titleBackGrey mb5">Instruktioner</h3>
+            <h3 class="titleBackGrey mb5 recipe-section-heading">Instruktioner</h3>
             <span>
               $for(instructions)$
               $if(instructions.list)$$for(instructions.list)$
-              <p class="p10 "><span class="dblock bold txt-dark-gray step-counter"></span>$instructions.list$</p>
+              <p class="p10 mb0"><span class="dblock bold txt-dark-gray step-counter"></span>$instructions.list$</p>
               $endfor$$endif$
               $endfor$
             </span>
