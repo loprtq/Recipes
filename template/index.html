@@ -7,6 +7,21 @@
   $for(css)$
   <link rel="stylesheet" type="text/css" href="$css$">
   $endfor$
+  <style>
+    .recipe_ingredients ul li {
+      border-bottom: 0;
+    }
+
+    .recipe_ingredients .recipe-ingredient-list {
+      list-style: disc;
+      margin: 0 0 0.625rem;
+      padding-left: 1.25rem;
+    }
+
+    .recipe_ingredients .recipe-ingredient-list li {
+      padding: 0.25rem 0;
+    }
+  </style>
 </head>
 <body class="print">
   <main class="row backwhite">
@@ -50,29 +65,40 @@
       <!-- End of technical infos -->
       <div class="row">
         <!-- Ingredients -->
-        <div class="small-4 columns recipe_ingredients">
+        <div class="small-12 medium-4 columns recipe_ingredients">
           <h3 class="titleBackGrey mb0">Ingredienser</h3>
           $if(ingredients)$
           <ul>
             $for(ingredients)$
             $if(ingredients.group)$
-            <li>
+            <li class="recipe-ingredient-group">
               <span style="text-transform: uppercase; color: #333333; font-family: larsseit-bold-webfont,Helvetica,Arial,sans-serif">$ingredients.group$</span>
+              <ul class="recipe-ingredient-list">
+                $for(ingredients.list)$
+                <li>
+                  <span>$ingredients.list.name$</span>
+                  $if(ingredients.list.amount)$<span>: $ingredients.list.amount$ $if(ingredients.list.unit)$$ingredients.list.unit$$endif$</span>$endif$
+                  $if(ingredients.list.notes)$<span>$ingredients.list.notes$</span>$endif$
+                </li>
+                $endfor$
+              </ul>
             </li>
-            $endif$
+            $else$
             $for(ingredients.list)$
             <li>
               <span>$ingredients.list.name$</span>
               $if(ingredients.list.amount)$<span>: $ingredients.list.amount$ $if(ingredients.list.unit)$$ingredients.list.unit$$endif$</span>$endif$
               $if(ingredients.list.notes)$<span>$ingredients.list.notes$</span>$endif$
             </li>
-            $endfor$$endfor$
+            $endfor$
+            $endif$
+            $endfor$
           </ul>
           $endif$
         </div>
         <!-- End of ingredients -->
         <!-- Instructions -->
-        <div class="small-8 columns">
+        <div class="small-12 medium-8 columns">
           $if(instructions)$
           <div id="preparation">
             <h3 class="titleBackGrey mb5">Instruktioner</h3>
