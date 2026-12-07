@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en-US">
+<html lang="da">
 <head>
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,33 +7,6 @@
   $for(css)$
   <link rel="stylesheet" type="text/css" href="$css$">
   $endfor$
-  <style>
-    .recipe_main {
-      color: #595959;
-    }
-
-    .recipe-section-heading {
-      background-color: #f4f1ea;
-      color: #333333;
-      padding: 0.75rem 1rem;
-      text-align: left;
-      border-radius: 4px;
-    }
-
-    .recipe_ingredients ul li {
-      border-bottom: 0;
-    }
-
-    .recipe_ingredients .recipe-ingredient-list {
-      list-style: disc;
-      margin: 0 0 0.625rem;
-      padding-left: 1.25rem;
-    }
-
-    .recipe_ingredients .recipe-ingredient-list li {
-      padding: 0.25rem 0;
-    }
-  </style>
 </head>
 <body class="print">
   <main class="row backwhite">
@@ -56,19 +29,19 @@
           <ul class="menu expanded inline-datas">
             $if(servings)$$for(servings)$
             <li class="icon-man">
-              <span id="LblRecetteNombre" class="yield">$servings.value$ $servings.unit$</span>
+              <span class="yield">$servings.value$ $servings.unit$</span>
             </li>
             $endfor$$endif$
             $if(time)$$for(time)$
-            <li id="trPrepa" class="time-$time.group$ icon-$time.group$">
+            <li class="time-$time.group$ icon-$time.group$">
               $if(time.list)$$for(time.list)$
-              <span><span id="LblRecetteTemps$time.group$">$time.list.value$ $time.list.unit$</span><span id="prepTimeISO" class="value-title" title="PT20M"></span></span>
+              <span>$time.list.value$ $time.list.unit$</span>
               $endfor$$endif$
             </li>
             $endfor$$endif$
             $if(difficulty)$
             <li class="icon-level">
-              <span id="LblRecetteDifficulte">$difficulty$</span>
+              <span>$difficulty$</span>
             </li>
             $endif$
           </ul>
@@ -84,7 +57,7 @@
             $for(ingredients)$
             $if(ingredients.group)$
             <li class="recipe-ingredient-group">
-              <span style="text-transform: uppercase; color: #333333; font-family: larsseit-bold-webfont,Helvetica,Arial,sans-serif">$ingredients.group$</span>
+              <span class="recipe-ingredient-group-title">$ingredients.group$</span>
               <ul class="recipe-ingredient-list">
                 $for(ingredients.list)$
                 <li>
@@ -139,11 +112,5 @@
       </div>
     </article>
   </main>
-  <script type="text/javascript">
-    var x = document.getElementsByClassName("step-counter");
-    [].forEach.call(x, function(element, index) {
-      element.innerHTML = "Trin " + (index + 1);
-    });
-  </script>
 </body>
 </html>

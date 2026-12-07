@@ -1,5 +1,10 @@
 ---
 title: "Opskrifter"
+subtitle: "Opskrifter til alle lejligheder"
+format:
+  html:
+    css: template/index-listing.css
+    include-after-body: template/index-listing.js
 listing:
   contents: recipes
   type: grid
@@ -7,7 +12,7 @@ listing:
   sort: "title"
   sort-ui: true
   filter-ui: true
-  fields: [title, categories, difficulty]
+  fields: [title, summary]
 ---
 
 ::: {#recipe-list}

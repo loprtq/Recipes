@@ -1,0 +1,165 @@
+#quarto-document-content {
+  grid-column: body-content-start / page-end-inset;
+  max-width: none;
+}
+
+#listing-listing .quarto-listing-cols-3 {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+  max-width: 71rem;
+  margin-inline: auto;
+}
+
+.quarto-grid-item .card-body {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 9rem;
+}
+
+.quarto-grid-item .listing-title {
+  color: #333333;
+  margin: 0;
+  padding: 0.75rem;
+  min-height: 2.75rem;
+}
+
+.quarto-grid-item.card.category-bread-card {
+  background: #f4eddf;
+}
+
+.quarto-grid-item.card.category-dessert-card {
+  background: #f6e8e7;
+}
+
+.quarto-grid-item.card.category-cookie-card {
+  background: #f2ead8;
+}
+
+.quarto-grid-item.card.category-salad-card {
+  background: #e7efe8;
+}
+
+.quarto-grid-item.card.category-soup-card {
+  background: #f1e4d5;
+}
+
+.quarto-grid-item.card.category-meat-card {
+  background: #eee0d9;
+}
+
+.quarto-grid-item.card.category-fish-card {
+  background: #dfeaf0;
+}
+
+.quarto-grid-item.card.category-vegetarian-card {
+  background: #e1eddd;
+}
+
+.quarto-grid-item.card.category-pasta-card {
+  background: #ede8cd;
+}
+
+.quarto-grid-item.card.category-sauce-card {
+  background: #ede5ee;
+}
+
+.quarto-grid-item.card.category-drink-card {
+  background: #dfebed;
+}
+
+.quarto-grid-item.card.category-default-card {
+  background: #eeeae2;
+}
+
+.quarto-grid-item .listing-category {
+  display: none;
+}
+
+.quarto-grid-item table {
+  width: calc(100% - 1.5rem);
+  margin: 0.25rem 0.75rem 0.75rem;
+  border: 0;
+  table-layout: fixed;
+}
+
+.quarto-grid-item table td {
+  border: 0;
+  padding: 0;
+}
+
+.quarto-grid-item table td:first-child {
+  display: none;
+}
+
+.quarto-grid-item table td:last-child {
+  color: #595959;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+
+#quarto-document-content #quarto-margin-sidebar.category-layout-top {
+  width: 100%;
+  max-width: none;
+  margin: 0 0 1rem;
+  padding: 0;
+  position: static;
+}
+
+#quarto-margin-sidebar.category-layout-top .quarto-listing-category {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+#quarto-margin-sidebar.category-layout-top .quarto-listing-category-title {
+  margin-bottom: 0.5rem;
+}
+
+#quarto-margin-sidebar.category-layout-top .category {
+  border: 1px solid #d6d6d6;
+  border-radius: 999px;
+  background: #ffffff;
+  padding: 0.25rem 0.625rem;
+}
+
+#listing-listing .listing-actions-group {
+  gap: 0.75rem;
+}
+
+#listing-pagination .pagination {
+  width: 100%;
+  justify-content: center;
+}
+
+#listing-listing .listing-actions-group .form-select,
+#listing-listing .listing-actions-group .form-control {
+  min-height: 2.75rem;
+  border: 1px solid #d6d6d6;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #595959;
+}
+
+#listing-listing .listing-actions-group .form-select:focus,
+#listing-listing .listing-actions-group .form-control:focus {
+  border-color: #8d8d8d;
+  box-shadow: 0 0 0 0.2rem rgba(141, 141, 141, 0.12);
+}
+
+#listing-listing .listing-actions-group .input-group-text {
+  border: 0;
+  background: transparent;
+  color: #6d685f;
+}
+
+#title-block-header h1.title {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+#title-block-header .subtitle {
+  color: #595959;
+  font-size: 1rem;
+  margin-bottom: 1.25rem;
+}
