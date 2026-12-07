@@ -12,7 +12,7 @@ listing:
   sort: "title"
   sort-ui: true
   filter-ui: true
-  fields: [title, summary]
+  fields: [title, summary, categories, difficulty]
 ---
 
 ::: {#recipe-list}

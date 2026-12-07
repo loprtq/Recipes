@@ -42,6 +42,43 @@
     var listing = window["quarto-listings"] &&
       window["quarto-listings"]["listing-listing"];
 
+    if (listing) {
+      var difficultyOrder = {
+        "nem": 1,
+        "medium": 2,
+        "svær": 3
+      };
+
+      listing.items.forEach(function (item) {
+        var card = item.elm;
+        var category = card.querySelector(".listing-categories");
+        var difficulty = card.querySelector(".difficulty");
+        var difficultyValue = difficulty
+          ? difficultyOrder[difficulty.textContent.trim().toLocaleLowerCase("da")]
+          : undefined;
+
+        item.values({
+          "listing-category-sort": category ? category.textContent.trim() : "",
+          "listing-ease-sort": String(difficultyValue || 99)
+        });
+      });
+
+      if (sortSelect) {
+        [
+          { value: "listing-category-sort", label: "Kategori" },
+          { value: "listing-ease-sort", label: "Sværhedsgrad" }
+        ].forEach(function (sortOption) {
+          if (!sortSelect.querySelector('option[value="' + sortOption.value + '"]')) {
+            var option = document.createElement("option");
+            option.value = sortOption.value;
+            option.setAttribute("data-direction", "asc");
+            option.textContent = sortOption.label;
+            sortSelect.appendChild(option);
+          }
+        });
+      }
+    }
+
     if (listing && listing.pagination) {
       listing.pagination.innerWindow = 4;
       listing.update();
@@ -93,7 +130,7 @@
     if (listing) {
       document.querySelectorAll(".quarto-grid-item").forEach(function (item) {
         var wrapper = item.closest(".g-col-1");
-        var summaryCell = item.querySelector("table td:last-child");
+        var summaryCell = item.querySelector("table td.summary");
         if (!wrapper || !summaryCell) {
           return;
         }

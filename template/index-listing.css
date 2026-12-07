@@ -72,7 +72,7 @@
   background: #eeeae2;
 }
 
-.quarto-grid-item .listing-category {
+.quarto-grid-item .listing-categories {
   display: none;
 }
 
@@ -92,6 +92,10 @@
   display: none;
 }
 
+.quarto-grid-item table td.difficulty {
+  display: none;
+}
+
 .quarto-grid-item table td:last-child {
   color: #595959;
   font-size: 0.8125rem;
@@ -99,6 +103,7 @@
 }
 
 #quarto-document-content #quarto-margin-sidebar.category-layout-top {
+  display: block;
   width: 100%;
   max-width: none;
   margin: 0 0 1rem;
@@ -125,6 +130,11 @@
 
 #listing-listing .listing-actions-group {
   gap: 0.75rem;
+}
+
+#listing-listing .quarto-listing-filter {
+  flex: 1 1 14.4rem;
+  max-width: 21.6rem;
 }
 
 #listing-pagination .pagination {
