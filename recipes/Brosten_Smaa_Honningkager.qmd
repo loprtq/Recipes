@@ -6,7 +6,7 @@ format:
     css: ../template/index.css
 
 title: Brøstens små honningkager
-categories: [Kage, Honning, Jul]
+categories: [Brød og bagværk]
 course: Dessert
 cuisine: Dansk
 keyword: honningkager, kanel, jul

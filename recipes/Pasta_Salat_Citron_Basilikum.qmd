@@ -6,7 +6,7 @@ format:
     css: ../template/index.css
 
 title: Pastasalat med citron og basilikum
-categories: [Salat, Pasta]
+categories: [Salater og kolde retter]
 course: Tilbehør
 cuisine: Italiensk
 keyword: pasta, citron, basilikum

@@ -6,7 +6,7 @@ format:
     css: ../template/index.css
 
 title: Tines franske citrontærte
-categories: [Citrus, Tærte]
+categories: [Brød og bagværk]
 course: Dessert
 cuisine: Fransk
 keyword: citron, tærte

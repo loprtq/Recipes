@@ -6,7 +6,7 @@ format:
     css: ../template/index.css
 
 title: Makronmuffins
-categories: [Kage, Muffins]
+categories: [Brød og bagværk]
 course: Dessert
 cuisine: Dansk
 keyword: muffins, makroner, mandel

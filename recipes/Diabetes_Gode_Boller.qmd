@@ -6,7 +6,7 @@ format:
     css: ../template/index.css
 
 title: Diabetesvenlige boller
-categories: [Brød, Boller]
+categories: [Brød og bagværk]
 course: Morgenmad
 cuisine: Dansk
 keyword: boller, diabetesvenlig, gær

@@ -6,7 +6,7 @@ format:
     css: ../template/index.css
 
 title: God æblekage
-categories: [Kage, Æble]
+categories: [Brød og bagværk]
 course: Dessert
 cuisine: Dansk
 keyword: æble, kage, kanel

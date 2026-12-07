@@ -6,7 +6,7 @@ format:
     css: ../template/index.css
 
 title: Focaccia med rosmarin
-categories: [Brød, Focaccia]
+categories: [Brød og bagværk]
 course: Tilbehør
 cuisine: Italiensk
 keyword: focaccia, rosmarin, olivenolie

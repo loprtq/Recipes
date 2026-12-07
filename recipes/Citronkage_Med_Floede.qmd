@@ -6,7 +6,7 @@ format:
     css: ../template/index.css
 
 title: Citronkage med fløde
-categories: [Kage, Citrus]
+categories: [Brød og bagværk]
 course: Dessert
 cuisine: Dansk
 keyword: citron, kage, mandler, fløde

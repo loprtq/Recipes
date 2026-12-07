@@ -6,7 +6,7 @@ format:
     css: ../template/index.css
 
 title: Makronkage med appelsin
-categories: [Kage, Appelsin, Makron]
+categories: [Brød og bagværk]
 course: Dessert
 cuisine: Dansk
 keyword: makron, appelsin, mandler

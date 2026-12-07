@@ -6,7 +6,7 @@ format:
     css: ../template/index.css
 
 title: Steffens brød
-categories: [Brød]
+categories: [Brød og bagværk]
 course: Tilbehør
 cuisine: Dansk
 keyword: brød, gær, olie

@@ -6,7 +6,7 @@ format:
     css: ../template/index.css
 
 title: Lun chokoladefondant med flydende midte
-categories: [Dessert, Chokolade]
+categories: [Desserter og søde sager]
 course: Dessert
 cuisine: Fransk
 keyword: chokolade, fondant, dessert

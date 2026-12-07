@@ -6,7 +6,7 @@ format:
     css: ../template/index.css
 
 title: Kikskage med chokolade
-categories: [Kage, Chokolade]
+categories: [Brød og bagværk]
 course: Dessert
 cuisine: Dansk
 keyword: kikskage, chokolade, mandarin

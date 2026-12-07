@@ -6,7 +6,7 @@ format:
     css: ../template/index.css
 
 title: Vandbakkelser
-categories: [Bagværk, Dessert]
+categories: [Brød og bagværk]
 course: Dessert
 cuisine: Dansk
 keyword: vandbakkelser, flødeskum, kage

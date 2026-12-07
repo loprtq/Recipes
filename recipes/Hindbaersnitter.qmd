@@ -6,7 +6,7 @@ format:
     css: ../template/index.css
 
 title: Hindbærsnitter
-categories: [Kage, Hindbær]
+categories: [Brød og bagværk]
 course: Dessert
 cuisine: Dansk
 keyword: hindbærsnitter, hindbær, mørdej

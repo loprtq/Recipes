@@ -6,7 +6,7 @@ format:
     css: ../template/index.css
 
 title: Fransk frugtkage
-categories: [Kage, Frugt]
+categories: [Brød og bagværk]
 course: Dessert
 cuisine: Fransk
 keyword: frugtkage, citron, chokolade

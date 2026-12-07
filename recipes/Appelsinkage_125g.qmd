@@ -6,7 +6,7 @@ format:
     css: ../template/index.css
 
 title: Appelsinkage
-categories: [Kage, Citrus]
+categories: [Brød og bagværk]
 course: Dessert
 cuisine: Dansk
 keyword: appelsin, kage, citrus

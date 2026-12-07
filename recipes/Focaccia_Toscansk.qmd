@@ -6,7 +6,7 @@ format:
     css: ../template/index.css
 
 title: Toscansk focaccia
-categories: [Brød, Focaccia]
+categories: [Brød og bagværk]
 course: Tilbehør
 cuisine: Italiensk
 keyword: focaccia, fladbrød, olivenolie

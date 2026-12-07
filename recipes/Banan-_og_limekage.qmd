@@ -6,7 +6,7 @@ format:
     css: ../template/index.css
 
 title: Banan- og limekage
-categories: [Citrus, Kanel]
+categories: [Brød og bagværk]
 course: Dessert
 cuisine: Bagning
 keyword: Citrus, kage

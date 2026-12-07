@@ -6,7 +6,7 @@ format:
     css: ../template/index.css
 
 title: Rosesorbet
-categories: [Dessert, Sorbet]
+categories: [Desserter og søde sager]
 course: Dessert
 cuisine: Dansk
 keyword: sorbet, roser, sommer

@@ -5,8 +5,8 @@ format:
     template: ../template/index.html
     css: ../template/index.css
 
-title: Signes appelsinkage
-categories: [Kage, Appelsin]
+title: Appelsinkage
+categories: [Brød og bagværk]
 course: Dessert
 cuisine: Dansk
 keyword: appelsin, kage, citrus
