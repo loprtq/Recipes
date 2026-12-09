@@ -35,7 +35,8 @@ ingredients:
         name: Sukker
       - amount: 4
         unit: stk
-        name: Æggeblommer
+        name: Æg
+        notes: (blommer)
       - amount: 375
         unit: g
         name: Mel
@@ -49,15 +50,17 @@ ingredients:
     list:
       - amount: 4
         unit: stk
-        name: Æggehvider
+        name: Æg
+        notes: (hvider)
       - amount: 250
         unit: g
         name: Sukker
 instructions:
   - list:
-      - Rør margarine og sukker sammen, og pisk æggeblommerne i.
-      - Bland mel og bagepulver, og rør det i dejen skiftevis med mælken.
-      - Fordel dejen i en bradepande.
-      - Pisk æggehviderne stive. Tilsæt sukkeret lidt ad gangen, og fordel marengsen over dejen.
-      - Bag ved 200 °C i cirka 25-30 minutter, til marengsen er gylden.
+      - Rør margarine og sukker sammen, og pisk æggeblommerne i
+      - Bland mel og bagepulver, og rør det i dejen skiftevis med mælken
+      - Fordel dejen i en bradepande
+      - Pisk æggehviderne stive og tilsæt sukkeret lidt ad gangen, til marengsen er blank og stiv
+      - Fordel marengsen over dejen
+      - Bag ved 200 °C i ca. 25-30 minutter, til marengsen er gylden
 ---

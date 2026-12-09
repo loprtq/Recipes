@@ -45,6 +45,7 @@ ingredients:
       - amount: 2
         unit: stk
         name: Æg
+
   - group: Fyld
     list:
       - amount: 90
@@ -59,6 +60,7 @@ ingredients:
       - amount: 25
         unit: g
         name: Rosiner
+        
   - group: Pensling og pynt
     list:
       - amount: 1
@@ -71,9 +73,9 @@ ingredients:
         notes: (flager)
 instructions:
   - list:
-      - Rør gæren ud i det kolde vand. Smuldr margarine i melet, tilsæt sukker og æg, og ælt det sammen med gæren.
-      - Stil dejen koldt i 2-3 timer.
-      - Rør sukker, margarine, marcipan og rosiner sammen til fyld.
-      - Rul eller tryk dejen ud, fordel fyldet på midten, og fold dejen omkring det.
-      - Pensl med sammenpisket æg, drys med mandelflager, og bag ved 250 °C i cirka 10 minutter.
+      - Rør gæren ud i det kolde vand. Smuldr margarine i melet, tilsæt sukker og æg, og ælt det sammen med gæren
+      - Stil dejen koldt i 2-3 timer
+      - Rør sukker, margarine, marcipan og rosiner sammen til fyld
+      - Rul eller tryk dejen ud, fordel fyldet på midten, og fold dejen omkring det
+      - Pensl med sammenpisket æg, drys med mandelflager, og bag ved 250 °C i ca. 10 minutter
 ---

@@ -38,10 +38,12 @@ ingredients:
         name: Mel
       - amount: 100
         unit: g
-        name: Hakkede mandler
+        name: Mandler
+        notes: (finthakket)
       - amount: 50
         unit: g
-        name: Finthakkede rosiner
+        name: Rosiner
+        notes: (finthakket)
       - amount: 2
         unit: dl
         name: Olie
@@ -54,7 +56,8 @@ ingredients:
       - amount: 3
         unit: stk
         name: Appelsiner
-        notes: (revet skal)
+        notes: (skal)
+
   - group: Marengs
     list:
       - amount: 3
@@ -69,8 +72,9 @@ ingredients:
         notes: (saft)
 instructions:
   - list:
-      - Pisk æg og sukker lyst. Rør mel, mandler, rosiner, olie, bagepulver, vaniljesukker og appelsinskal i.
-      - Hæld dejen i en smurt form, og bag ved 155 °C i 35-40 minutter.
-      - Pisk æggehvider og sukker stift, og smag til med appelsinsaft.
-      - Fordel marengsen på kagen, og bag yderligere cirka 5 minutter, til toppen er let gylden.
+      - Pisk æg og sukker lyst
+      - Rør mel, mandler, rosiner, olie, bagepulver, vaniljesukker og appelsinskal i
+      - Hæld dejen i en smurt form, og bag ved 155 °C i 35-40 minutter
+      - Pisk æggehvider og sukker stift, og smag til med appelsinsaft
+      - Fordel marengsen på kagen, og bag yderligere ca. 5 minutter, til toppen er let gylden
 ---

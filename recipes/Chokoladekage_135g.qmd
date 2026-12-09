@@ -46,9 +46,9 @@ ingredients:
         name: Bagepulver
 instructions:
   - list:
-      - Smelt margarine og chokolade forsigtigt sammen, og lad blandingen køle lidt af.
-      - Pisk sukker og æg sammen, og rør chokoladeblandingen i.
-      - Vend melet og bagepulveret i dejen.
-      - Hæld dejen i en smurt springform, og bag ved 170 °C i cirka 45 minutter.
-      - Lad kagen køle af i formen.
+      - Smelt margarine og chokolade forsigtigt sammen, og lad blandingen køle lidt af
+      - Pisk sukker og æg sammen, og rør chokoladeblandingen i
+      - Vend melet og bagepulveret i dejen
+      - Hæld dejen i en smurt springform, og bag ved 170 °C i ca. 45 minutter
+      - Lad kagen køle af i springformen
 ---

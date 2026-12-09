@@ -47,9 +47,9 @@ ingredients:
         name: Pasteuriserede æggehvider
 instructions:
   - list:
-      - Kog vand, sukker og vaniljesukker op, til sukkeret er opløst.
-      - Tag gryden af varmen, og lad rosenbladene trække i siruppen. Si bladene fra, og køl siruppen helt af.
-      - Frys siruppen i en egnet beholder. Rør i den under indfrysningen, eller kør den på en ismaskine.
-      - Pisk æggehviderne let og vend dem i sorbeten, når den begynder at sætte sig.
-      - Frys videre, til sorbeten er fast.
+      - Kog vand, sukker og vaniljesukker op, indtil sukkeret er opløst
+      - Tag gryden af varmen, og lad rosenbladene trække i siruppen. Si bladene fra, og køl siruppen helt af
+      - Frys siruppen i en egnet beholder. Rør i den under indfrysningen, eller kør den på en ismaskine
+      - Pisk æggehviderne let og vend dem i sorbeten, når den begynder at sætte sig
+      - Frys videre, til sorbeten er fast
 ---

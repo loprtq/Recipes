@@ -40,7 +40,7 @@ ingredients:
         name: Smeltet margarine
       - amount: 1
         unit: dl
-        name: Mælk eller kærnemælk
+        name: Mælk/kærnemælk
       - amount: 1
         unit: tsk
         name: Natron
@@ -52,8 +52,8 @@ ingredients:
         name: Nelliker
 instructions:
   - list:
-      - Rør sukker, æg og smeltet margarine sammen.
-      - Bland mel, natron, kanel og nelliker, og rør det i skiftevis med mælken.
-      - Hæld dejen i en smurt form.
-      - Bag ved 175 °C, til kagen er gennembagt.
+      - Rør sukker, æg og smeltet margarine sammen
+      - Bland mel, natron, kanel og nelliker, og rør det i skiftevis med mælken
+      - Hæld dejen i en smurt form
+      - Bag ved 175 °C, til kagen er gennembagt
 ---

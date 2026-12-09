@@ -54,8 +54,8 @@ ingredients:
         notes: (til overtræk)
 instructions:
   - list:
-      - Rør margarine og sukker sammen. Tilsæt æggene ét ad gangen.
-      - Bland mel og bagepulver, og vend det i dejen sammen med mælken og citronskal.
-      - Hæld dejen i en smurt randform, og bag ved 180 °C, til kagen er gennembagt.
-      - Lad kagen køle af, og pynt med smeltet chokolade.
+      - Rør margarine og sukker sammen. Tilsæt æggene ét ad gangen
+      - Bland mel og bagepulver, og vend det i dejen sammen med mælken og citronskal
+      - Hæld dejen i en smurt randform, og bag ved 180 °C, til kagen er gennembagt
+      - Lad kagen køle af, og pynt med smeltet chokolade
 ---

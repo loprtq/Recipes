@@ -23,7 +23,7 @@ time:
 servings:
   - value: 1
     unit: kage
-summary: Krydret honningkage med kærnemælk og citronskal.
+summary: Honningkage med kærnemælk og citronskal.
 ingredients:
   - group: Dej
     list:
@@ -60,12 +60,12 @@ ingredients:
       - amount: 1
         unit: stk
         name: Citron
-        notes: (revet skal)
+        notes: (skal)
 instructions:
   - list:
-      - Varm sirup og margarine sammen ved svag varme, og lad blandingen køle af.
-      - Rør farin, æg og kærnemælk i.
-      - Bland mel, bagepulver, natron og krydderier, og vend det i dejen sammen med citronskal.
-      - Hæld dejen i en smurt form.
-      - Bag ved 180 °C, til kagen er gennembagt; begynd at kontrollere efter cirka 35 minutter.
+      - Varm sirup og margarine sammen ved svag varme, og lad blandingen køle af
+      - Rør brun farin, æg og kærnemælk i
+      - Bland mel, bagepulver, natron og krydderier, og vend det i dejen sammen med citronskal
+      - Hæld dejen i en smurt form
+      - Bag ved 180 °C, til kagen er gennembagt; begynd at kontrollere efter ca. 35 minutter
 ---

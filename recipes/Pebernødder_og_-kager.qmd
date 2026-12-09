@@ -54,8 +54,9 @@ ingredients:
 
 instructions:
   - list:
-    - "Rør sukker og smør med en hvid dejskraber"
-    - "Tilsæt æg og rør sammen"
-    - "Bland krydderier, bagepulver og mel og tilsæt til smørblandingen. Ælt dejen sammen."
-    - "Tril dejen til pebernødder eller udrul i ca. 3 mm. tykkelse og udstik til peberkager. Bag kagerne 12-14 minutter ved 170 grader og herefter evt. tørring ved 100 grader."
+    - Rør sukker og smør med en hvid dejskraber
+    - Tilsæt æg og rør sammen
+    - Bland krydderier, bagepulver og mel og tilsæt til smørblandingen. Ælt dejen sammen.
+    - Tril dejen til pebernødder eller udrul i ca. 3 mm. tykkelse og udstik til peberkager.
+    - Bag kagerne 12-14 minutter ved 170 grader og herefter evt. tørring ved 100 grader.
 ---
