@@ -37,17 +37,17 @@ ingredients:
         name: Mel
       - amount: 125
         unit: g
-        name: Knuste makroner
+        name: Makroner
       - amount: ½
         unit: spsk
         name: Mandelolie
       - amount: 125
         unit: g
-        name: Smeltet smør
+        name: Smør
 instructions:
   - list:
-      - Pisk æg og sukker lyst og luftigt.
-      - Vend mel og knuste makroner i, og rør mandelolie og smeltet smør i.
-      - Fordel dejen i muffinsforme.
-      - Bag ved 200 °C i cirka 15 minutter.
+      - Pisk æg og sukker lyst og luftigt
+      - Vend mel og knuste makroner i, og rør mandelolie og smeltet smør i
+      - Fordel dejen i muffinsforme
+      - Bag ved 200 °C i ca. 15 minutter
 ---

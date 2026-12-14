@@ -1,0 +1,61 @@
+---
+format:
+  html:
+    theme: none
+    template: ../template/index.html
+    css: ../template/index.css
+
+title: Rabarberkage
+categories: [Brød og bagværk]
+course: Dessert
+cuisine: Dansk
+keyword: rabarber
+difficulty: Nem
+time:
+  - group: Prep
+    list:
+      - value: 15
+        unit: minutter
+  - group: Cook
+    list:
+      - value: 35
+        unit: minutter
+servings:
+  - value: 1
+    unit: kage
+summary: Rabarberkage med hakket rabarber og creme fraiche.
+ingredients:
+  - group: Kage
+    list:
+      - amount: 150
+        unit: g
+        name: Margarine
+      - amount: 125
+        unit: g
+        name: Sukker
+      - amount: 2
+        unit: stk
+        name: Æg
+      - amount: 125
+        unit: g
+        name: Mel
+      - amount: 1
+        unit: tsk
+        name: Bagepulver
+      - amount: 200
+        unit: g
+        name: Rabarber
+        
+  - group: Serveringsforslag  
+    list:
+      - amount: 1
+        unit: portion
+        name: Creme fraiche
+instructions:
+  - list:
+      - Rør margarine og sukker sammen, og tilsæt æg
+      - Vend mel og bagepulver i dejen
+      - Vend finthakkede rabarberstykker i lidt mel, og rør dem i dejen
+      - Fordel dejen i en rund form, og bag ved 185 °C i ca. 35 minutter
+      - Servér kagen, evt. med creme fraiche.
+---

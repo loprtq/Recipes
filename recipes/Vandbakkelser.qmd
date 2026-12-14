@@ -44,12 +44,11 @@ ingredients:
       - amount: 2
         unit: dl
         name: Piskefløde
-        notes: (til fyld)
 instructions:
   - list:
-      - Bring vand og smør i kog. Tag gryden af varmen, og rør melet og saltet i på én gang.
-      - Rør kraftigt, til dejen slipper gryde og ske. Lad den køle lidt.
-      - Rør æggene i et ad gangen; dejen skal være blank og fast.
-      - Sæt dejen i små toppe på en bageplade. Bag ved 200 °C i cirka 25 minutter uden at åbne ovnen undervejs.
-      - Afkøl, og fyld med pisket fløde.
+      - Bring vand og smør i kog. Tag gryden af varmen, og rør melet og saltet i på én gang
+      - Rør kraftigt, til dejen slipper gryde og ske. Lad den køle lidt
+      - Rør æggene i ét ad gangen; dejen skal være blank og fast
+      - Sæt dejen i små toppe på en bageplade. Bag ved 200 °C i ca. 25 minutter uden at åbne ovnen undervejs
+      - Afkøl, og fyld med pisket fløde
 ---

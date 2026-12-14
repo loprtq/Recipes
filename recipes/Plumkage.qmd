@@ -50,8 +50,8 @@ ingredients:
         name: Hakkede nødder og chokolade
 instructions:
   - list:
-      - Rør margarine og sukker sammen. Tilsæt æggene ét ad gangen.
-      - Bland mel og bagepulver, og rør det i dejen.
-      - Vend appelsinskal, appelsinsaft samt hakkede nødder og chokolade i.
-      - Hæld dejen i en smurt form, og bag ved cirka 170 °C, til kagen er gennembagt.
+      - Rør margarine og sukker sammen. Tilsæt æggene ét ad gangen
+      - Bland mel og bagepulver, og rør det i dejen
+      - Vend appelsinskal, appelsinsaft samt hakkede nødder og chokolade i
+      - Hæld dejen i en smurt form, og bag ved ca. 170 °C, til kagen er gennembagt
 ---

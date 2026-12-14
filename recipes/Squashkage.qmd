@@ -53,15 +53,16 @@ ingredients:
         name: Mel
       - amount: 2½
         unit: dl
-        name: Revet squash
+        name: Squash
+        notes: (revet)
       - amount: 250
         unit: g
         name: Ananas
-        notes: (i tern)
+        notes: (tern)
 instructions:
   - list:
-      - Pisk æg og sukker lyst og luftigt.
-      - Bland vaniljesukker, bagepulver, salt, kanel, natron og mel, og vend det i æggemassen.
-      - Rør squash og ananas i.
-      - Hæld dejen i en bradepande, og bag ved 175 °C i cirka 60 minutter.
+      - Pisk æg og sukker lyst og luftigt
+      - Bland vaniljesukker, bagepulver, salt, kanel, natron og mel, og vend det i æggemassen
+      - Rør squash og ananas i
+      - Hæld dejen i en bradepande, og bag ved 175 °C i ca. 60 minutter
 ---

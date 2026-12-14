@@ -50,21 +50,22 @@ ingredients:
         name: Bagepulver
       - amount: 2
         unit: stk
-        name: Citroner
-        notes: (fintrevet skal)
+        name: Citron
+        notes: (skal)
+
   - group: Sukkerlage
     list:
       - amount: 2
         unit: stk
-        name: Citroner
-        notes: (saften)
+        name: Citron
+        notes: (saft)
       - amount: 2
         unit: spsk
         name: Sukker
 instructions:
   - list:
-      - Pisk smør og sukker lyst. Tilsæt æggene et ad gangen.
-      - Vend mel, mælk, vaniljesukker, bagepulver og citronskal i dejen.
-      - Hæld dejen i en smurt springform, og bag ved 175 °C i cirka 35 minutter.
-      - Rør citronsaft med sukker, og hæld lagen over den varme kage.
+      - Pisk smør og sukker lyst. Tilsæt æggene ét ad gangen
+      - Vend mel, mælk, vaniljesukker, bagepulver og citronskal i dejen
+      - Hæld dejen i en smurt springform, og bag ved 175 °C i ca. 35 minutter
+      - Rør citronsaft med sukker, og hæld lagen over den varme kage
 ---

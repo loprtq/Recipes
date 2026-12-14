@@ -37,7 +37,7 @@ ingredients:
         name: Olivenolie
       - amount: 3¾
         unit: dl
-        name: Lunkent vand
+        name: Vand
       - amount: 1
         unit: tsk
         name: Salt
@@ -50,9 +50,9 @@ ingredients:
         notes: (til toppen)
 instructions:
   - list:
-      - Rør gæren ud i det lunkne vand, og tilsæt olie og salt.
-      - Ælt melet i lidt ad gangen, og ælt dejen godt sammen med rosmarinen.
-      - Lad dejen hæve tildækket i cirka en time.
-      - Tryk dejen ud på en bageplade, lav små fordybninger med fingrene, og dryp med olivenolie.
-      - Drys med groft salt, og bag ved 230 °C, til brødet er gyldent.
+      - Rør gæren ud i lunkent vand, og tilsæt olie og salt
+      - Ælt melet i lidt ad gangen, og ælt dejen godt sammen med rosmarinen
+      - Lad dejen hæve tildækket i ca. en time
+      - Tryk dejen ud på en bageplade, lav små fordybninger med fingrene, og dryp med olivenolie
+      - Drys med groft salt, og bag ved 230 °C, til brødet er gyldent
 ---

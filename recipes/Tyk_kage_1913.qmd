@@ -5,7 +5,7 @@ format:
     template: ../template/index.html
     css: ../template/index.css
 
-title: Tyk kage (1913)
+title: Tyk kage
 categories: [Brød og bagværk]
 course: Dessert
 cuisine: Bagning
@@ -57,9 +57,9 @@ ingredients:
         name: Rosiner
 instructions:
   - list:
-      - Lun fløden let, og rør gæren ud i den.
-      - Smuldr margarinen i melet, og rør sukker og æg i.
-      - Tilsæt gærblandingen, citronskal og rosiner, og rør dejen sammen.
-      - Hæld dejen i en smurt form, og lad den hæve til næsten dobbelt størrelse.
-      - Bag ved 200 °C i cirka 25 minutter, til kagen er gennembagt.
+      - Lun fløden let, og rør gæren ud i den
+      - Smuldr margarinen i melet, og rør sukker og æg i
+      - Tilsæt gærblandingen, citronskal og rosiner, og rør dejen sammen
+      - Hæld dejen i en smurt form, og lad den hæve til næsten dobbelt størrelse
+      - Bag ved 200 °C i ca. 25 minutter, til kagen er gennembagt
 ---

@@ -28,7 +28,7 @@ ingredients:
   - list:
       - amount: ½
         unit: l
-        name: Lunkent vand
+        name: Vand
       - amount: 50
         unit: g
         name: Gær
@@ -47,9 +47,10 @@ ingredients:
         notes: (til toppen)
 instructions:
   - list:
-      - Rør gæren ud i vandet sammen med saltet.
-      - Tilsæt melet gradvist, og ælt til en smidig dej. Ælt olivenolien ind til sidst.
-      - Lad dejen hæve tildækket i cirka 30 minutter.
-      - Tryk dejen ud i en olieret bradepande. Dryp med olie, drys med groft salt, og lad den hæve igen.
-      - Bag ved 220 °C, til brødet er let gyldent og gennembagt.
+      - Rør gæren ud i lunkent vand sammen med saltet
+      - Tilsæt melet gradvist, og ælt til en smidig dej. Ælt olivenolien ind til sidst
+      - Lad dejen hæve tildækket i ca. 30 minutter
+      - Tryk dejen ud i en olieret bradepande
+      - Dryp med olie, drys med groft salt, og lad den hæve igen
+      - Bag ved 220 °C, til brødet er let gyldent og gennembagt
 ---

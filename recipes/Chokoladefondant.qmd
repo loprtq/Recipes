@@ -46,13 +46,12 @@ ingredients:
         name: Æggehvider
       - amount: 1
         unit: portion
-        name: Neutral olie
-        notes: (til formene)
+        name: Olie
 instructions:
   - list:
-      - Smør fire små ovnfaste forme med olie, og læg en lille cirkel bagepapir i bunden.
-      - Smelt chokolade og smør forsigtigt sammen, og rør sukker og mel i.
-      - Rør æggeblommerne i. Pisk æggehviderne let skummende, og vend dem forsigtigt i chokolademassen.
-      - Fordel dejen i formene, og bag ved 200 °C i 9-11 minutter. Midten skal stadig være blød.
-      - Lad kagerne stå et øjeblik, løsn dem forsigtigt, og servér lune.
+      - Smør fire små ovnfaste forme med olie, og læg en lille cirkel bagepapir i bunden
+      - Smelt chokolade og smør forsigtigt sammen, og rør sukker og mel i
+      - Rør æggeblommerne i. Pisk æggehviderne let skummende, og vend dem forsigtigt i chokolademassen
+      - Fordel dejen i formene, og bag ved 200 °C i 9-11 minutter. Midten skal stadig være blød
+      - Lad kagerne stå et øjeblik, løsn dem forsigtigt, og servér lune
 ---

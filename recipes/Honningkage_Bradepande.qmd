@@ -5,7 +5,7 @@ format:
     template: ../template/index.html
     css: ../template/index.css
 
-title: Honningkage til bradepande
+title: Honningkage
 categories: [Brød og bagværk]
 course: Dessert
 cuisine: Dansk
@@ -23,7 +23,7 @@ time:
 servings:
   - value: 1
     unit: bradepandekage
-summary: Stor honningkage med appelsinskal og chokolade.
+summary: Honningkage med appelsinskal og chokolade.
 ingredients:
   - list:
       - amount: 500
@@ -38,7 +38,7 @@ ingredients:
       - amount: 2
         unit: stk
         name: Appelsiner
-        notes: (revet skal)
+        notes: (skal)
       - amount: 1
         unit: stk
         name: Æg
@@ -50,8 +50,9 @@ ingredients:
         name: Rosiner
 instructions:
   - list:
-      - Varm honning, smør og sukker forsigtigt sammen, til det er smeltet. Lad blandingen køle lidt af.
-      - Rør appelsinskal og æg i. Bland natron med mel, og vend det i sammen med rosinerne.
-      - Fordel dejen i en smurt bradepande.
-      - Bag ved 150 °C i cirka 35 minutter, til kagen er gennembagt.
+      - Varm honning, smør og sukker forsigtigt sammen, til det er smeltet, og lad blandingen køle lidt af
+      - Rør appelsinskal og æg i
+      - Bland natron med mel, og vend det i sammen med rosinerne
+      - Fordel dejen i en smurt bradepande
+      - Bag ved 150 °C i ca. 35 minutter, til kagen er gennembagt
 ---

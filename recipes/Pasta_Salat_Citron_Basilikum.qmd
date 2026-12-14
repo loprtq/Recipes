@@ -32,18 +32,16 @@ ingredients:
       - amount: 2
         unit: stk
         name: Tomater
-        notes: (i tern)
       - amount: 1
         unit: stk
         name: Rød peberfrugt
-        notes: (i tern)
-      - amount: 2-3
+      - amount: 3
         unit: fed
         name: Hvidløg
       - amount: 1
         unit: dl
         name: Olivenolie
-      - amount: 2-3
+      - amount: 3
         unit: spsk
         name: Hvidvinseddike
       - amount: 1
@@ -58,8 +56,9 @@ ingredients:
         name: Frisk basilikum
 instructions:
   - list:
-      - Kog pastaen efter pakkens anvisning. Hæld vandet fra, og lad pastaen køle af.
-      - Bland olie, eddike, citronsaft, presset hvidløg, salt og peber.
-      - Vend pastaen med tomater, peberfrugt og dressingen.
-      - Hak basilikummen, vend det meste i salaten, og pynt med resten.
+      - Kog pastaen efter pakkens anvisning
+      - Når pastaen er kogt, hæld vandet fra, og lad pastaen køle af
+      - Bland olie, eddike, citronsaft, presset hvidløg, salt og peberfrugt skåret i tern
+      - Vend pastaen med tomater skåret i tern, peberfrugt og dressingen
+      - Hak basilikummen, vend det meste i salaten, og pynt med resten
 ---

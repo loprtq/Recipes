@@ -43,7 +43,7 @@ ingredients:
       - amount: 1
         unit: tsk
         name: Bagepulver
-
+        
   - group: Glasur
     list:
       - amount: 100
@@ -61,13 +61,13 @@ ingredients:
       
 instructions:
   - list:
-    - "Pisk smør og sukker hvidt"
-    - "Tilsæt æggene et ad gangen"
-    - "Bland mel og bagepulver i samt revet skal fra en citron"
-    - "Put dejen i en smurt springsform"
-    - "Bag ved 175 grader i 30-60 minutter"
-    - "Vend kagen ud og køl den af"
-    - "Smelt 100 gram af sukkeret med saften fra én citron og én appelsin til sirup"
-    - "Hæld siruppen over kagen og lad den stå og trække mens der laves en tyk glasur af flormelis og citronsaften fra én citron"
-    - "Pynt kagen med glasur (glasuren kan farved med frugtfarve)"
+    - Pisk smør og sukker hvidt
+    - Tilsæt æggene et ad gangen
+    - Bland mel og bagepulver i samt revet skal fra en citron
+    - Put dejen i en smurt springsform
+    - Bag ved 175 grader i 30-60 minutter
+    - Vend kagen ud og køl den af
+    - Smelt 100 gram af sukkeret med saften fra én citron og én appelsin til sirup
+    - Hæld siruppen over kagen og lad den stå og trække mens der laves en tyk glasur af flormelis og citronsaften fra én citron
+    - Pynt kagen med glasur (glasuren kan farves med frugtfarve)
 ---
