@@ -5,7 +5,7 @@ format:
     template: ../template/index.html
     css: ../template/index.css
 
-title: Boller - Diabetesvenlige
+title: Boller
 categories: [Brød og bagværk]
 course: Morgenmad
 cuisine: Dansk
@@ -23,7 +23,7 @@ time:
 servings:
   - value: 16
     unit: boller
-summary: Gærboller sødet med sødemiddel.
+summary: Diabetesvenlige gærboller sødet med sødemiddel i stedet for sukker.
 ingredients:
   - list:
       - amount: 4

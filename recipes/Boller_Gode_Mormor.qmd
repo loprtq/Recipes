@@ -23,7 +23,7 @@ time:
 servings:
   - value: 30-40
     unit: boller
-summary: Store, grove boller med kerner og kardemomme, der koldhæves.
+summary: Koldhævede grove boller med kerner og kardemomme.
 ingredients:
   - list:
       - amount: 1
