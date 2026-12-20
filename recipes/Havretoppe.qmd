@@ -1,0 +1,70 @@
+---
+format:
+  html:
+    theme: none
+    template: ../template/index.html
+    css: ../template/index.css
+
+title: Havretoppe med appelsin, nelliker og koriander
+categories: [Småkager og kager]
+course: Dessert
+cuisine: Dansk
+keyword: havretoppe, jul, appelsin, nelliker, koriander
+difficulty: Nem
+time:
+  - group: Prep
+    list:
+      - value: 15
+        unit: minutter
+  - group: Cook
+    list:
+      - value: 15
+        unit: minutter
+servings:
+  - value: 40
+    unit: småkager
+summary: Sprøde julestykker af rørsukker, havregryn, nødder og krydderier.
+ingredients:
+  - amount: 55
+    unit: g
+    name: Rørsukker
+  - amount: 1
+    unit: nip
+    name: Salt
+  - amount: ¼
+    unit: stk
+    name: Appelsin
+    notes: "(skal)"
+  - amount: 5
+    unit: g
+    name: Vand
+  - amount: 50
+    unit: g
+    name: Smagsneutral olie
+  - amount: ½
+    unit: stk
+    name: Æg
+  - amount: 75
+    unit: g
+    name: Grovvalset havregryn
+  - amount: 55
+    unit: g
+    name: Havregryn
+  - amount: 10
+    unit: g
+    name: Hakkede hasselnødder
+  - amount: 20
+    unit: g
+    name: Koriander
+  - amount: 1
+    unit: nip
+    name: Nellike
+instructions:
+  - list:
+      - Rør rørsukker, salt, appelsinskal, vand, olie og æg godt sammen
+      - Bland grovvalset havregryn, almindelige havregryn, hakkede hasselnødder, koriander og nellike i
+      - Lad dejen hvile 5-10 minutter, til den har samlet sig, og formgiverne letter
+      - Sæt små toppe på bagepapir ved hjælp af to teskeer eller hændernes hånd
+      - Bag kagerne i 12-14 minutter ved 170 °C. Størrelsen skal være cirka som en to-kronestørrelse
+      - Lad kagerne køle af på bagepladen i mindst 10 minutter, før de tages af
+---

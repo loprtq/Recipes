@@ -1,0 +1,49 @@
+---
+format:
+  html:
+    theme: none
+    template: ../template/index.html
+    css: ../template/index.css
+
+title: NFP stenalderbrød
+categories: [Brød og bagværk]
+course: Morgenmad
+cuisine: Dansk
+keyword: stenalderbrød, kernebrød, fiber
+difficulty: Nem
+time:
+  - group: Prep
+    list:
+      - value: 10
+        unit: minutter
+  - group: Cook
+    list:
+      - value: 60
+        unit: minutter
+servings:
+  - value: 1
+    unit: brød
+summary: Nødfyldt stenalderbrød med hørfrø, sesam, græskærker og nødder.
+ingredients:
+  - amount: 400
+    unit: g
+    name: Brødblanding
+    notes: "(indeholdende 90 % frø og 10 % nødder)"
+  - amount: 3
+    unit: stk
+    name: Æg
+  - amount: ½
+    unit: tsk
+    name: Salt
+  - amount: ½
+    unit: dl
+    name: Rapsolie
+instructions:
+  - list:
+      - Bland æg, olie og salt sammen
+      - Tilsæt stenalderbrødblandingen og rør sammen
+      - Hæld dejen i en smurt eller bagepapirsforet form på cirka 1,5 liter
+      - Lad blandingen stå 1-2 timer, så frøene kan optage væsken
+      - Bag brødet i en forvarmet ovn ved 160 °C i ca. 60 minutter
+      - Vend brødet ud af formen, og lad det køle af på en rist
+---

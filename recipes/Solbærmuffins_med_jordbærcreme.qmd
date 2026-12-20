@@ -1,0 +1,86 @@
+---
+format:
+  html:
+    theme: none
+    template: ../template/index.html
+    css: ../template/index.css
+
+title: Solbærmuffins med jordbærcreme
+categories: [Kager og desserter]
+course: Dessert
+cuisine: Dansk
+keyword: muffins, solbær, jordbær, jul
+difficulty: Nem
+time:
+  - group: Prep
+    list:
+      - value: 20
+        unit: minutter
+  - group: Cook
+    list:
+      - value: 20
+        unit: minutter
+servings:
+  - value: 20
+    unit: muffins
+summary: Saftige solbærmuffins med hvid chokolade og cremet jordbærfrosting.
+ingredients:
+  - group: Muffins
+    list:
+      - amount: 300
+        unit: g
+        name: Hvedemel
+      - amount: 2
+        unit: tsk
+        name: Bagepulver
+      - amount: 180
+        unit: g
+        name: Sukker
+      - amount: 1
+        unit: stk
+        name: Æg
+      - amount: 2
+        unit: tsk
+        name: Vaniljesukker
+      - amount: 225
+        unit: ml
+        name: Mælk
+      - amount: 50
+        unit: g
+        name: Smør
+      - amount: 150
+        unit: g
+        name: Frosne solbær
+      - amount: 150
+        unit: g
+        name: Hvid chokolade
+  - group: Frosting
+    list:
+      - amount: 250
+        unit: g
+        name: Frosne jordbær
+      - amount: 2
+        unit: spsk
+        name: Sukker
+      - amount: 200
+        unit: g
+        name: Smør
+      - amount: 200
+        unit: g
+        name: Flødeost
+      - amount: 3
+        unit: spsk
+        name: Flormelis
+instructions:
+  - list:
+      - Forvarm ovnen til 200 °C på almindelig varmetilstand
+      - Rør blødgjort smør sammen med flødeosten, sukkeret og den afkølede jordbærblanding
+      - Bland mel, bagepulver og sukker i en skål
+      - Pisk æg, vaniljesukker, mælk og smeltet smør i
+      - Rør den våde blanding i melblandingen, og vend derefter solbær og groft hakket hvid chokolade i dejen.
+      - Fordel dejen i 20 muffinsforme, der kun fyldes op til to tredjedele
+      - Bag muffins i ca. 20 minutter, og lad dem køle af
+      - Kog jordbærene med sukkeret i en lille gryde, indtil de er møre, og lad dem koge yderligere ca. 10 minutter
+      - Lad jordbærblandingen køle helt af. Pisk smørret, flødeosten og flormelisen luftigt, og kom jordbærblandingen i
+      - Fyld frosting i en sprøjtepose, fordel den på muffinsene, og drys eventuelt med små stykker solbær eller pynt
+---
