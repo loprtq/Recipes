@@ -112,5 +112,61 @@
       </div>
     </article>
   </main>
+  <script>
+    (function () {
+      if (!("wakeLock" in navigator)) {
+        return;
+      }
+
+      var requesting = false;
+      var retryWhenReady = false;
+      var wakeLock = null;
+
+      async function acquireWakeLock() {
+        if (document.visibilityState !== "visible" || wakeLock) {
+          return;
+        }
+
+        if (requesting) {
+          retryWhenReady = true;
+          return;
+        }
+
+        requesting = true;
+        try {
+          var lock = await navigator.wakeLock.request("screen");
+          if (document.visibilityState !== "visible") {
+            await lock.release();
+            return;
+          }
+
+          wakeLock = lock;
+          lock.addEventListener("release", function () {
+            if (wakeLock === lock) {
+              wakeLock = null;
+            }
+          });
+        } catch (error) {
+          console.error("Unable to keep the screen awake.", error);
+        } finally {
+          requesting = false;
+          if (retryWhenReady) {
+            retryWhenReady = false;
+            if (document.visibilityState === "visible" && !wakeLock) {
+              acquireWakeLock();
+            }
+          }
+        }
+      }
+
+      document.addEventListener("visibilitychange", function () {
+        if (document.visibilityState === "visible") {
+          acquireWakeLock();
+        }
+      });
+
+      acquireWakeLock();
+    })();
+  </script>
 </body>
 </html>
