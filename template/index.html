@@ -21,13 +21,44 @@
     }
 
     .recipe-ingredient-toggle {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      column-gap: .5rem;
+      align-items: start;
       color: inherit;
       font: inherit;
     }
 
+    .recipe-ingredient-toggle::before {
+      content: "";
+      width: .875em;
+      height: .875em;
+      margin-top: .3125em;
+      border: 1px solid currentColor;
+      border-radius: 50%;
+    }
+
+    .recipe-ingredient-quantity {
+      text-align: right;
+      white-space: nowrap;
+      font-weight: 700;
+    }
+
     .recipe-ingredient-toggle[aria-pressed="true"] {
       color: #777;
+    }
+
+    .recipe-ingredient-toggle[aria-pressed="true"]::before {
+      background: #777 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 6l3 3 5-6' fill='none' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E") center / .625em no-repeat;
+      border-color: #777;
+    }
+
+    .recipe-ingredient-toggle[aria-pressed="true"] > span {
       text-decoration: line-through;
+    }
+
+    .recipe-ingredient-toggle[aria-pressed="true"] .recipe-ingredient-quantity {
+      font-weight: normal;
     }
 
     .recipe-ingredient-toggle:focus-visible {
@@ -56,19 +87,19 @@
         <div class="small-12 columns mt4">
           <ul class="menu expanded inline-datas">
             $if(servings)$$for(servings)$
-            <li class="icon-man">
+            <li class="recipe-metadata servings">
               <span class="yield">$servings.value$ $servings.unit$</span>
             </li>
             $endfor$$endif$
             $if(time)$$for(time)$
-            <li class="time-$time.group$ icon-$time.group$">
+            <li class="recipe-metadata time-$time.group$">
               $if(time.list)$$for(time.list)$
               <span>$time.list.value$ $time.list.unit$</span>
               $endfor$$endif$
             </li>
             $endfor$$endif$
             $if(difficulty)$
-            <li class="icon-level">
+            <li class="recipe-metadata difficulty">
               <span>$difficulty$</span>
             </li>
             $endif$
@@ -78,7 +109,7 @@
       <!-- End of technical infos -->
       <div class="row">
         <!-- Ingredients -->
-        <div class="small-12 large-4 columns recipe_ingredients">
+        <div class="small-12 medium-7 large-5 columns recipe_ingredients">
           <h3 class="titleBackGrey mb0 recipe-section-heading">Ingredienser</h3>
           $if(ingredients)$
           <ul>
@@ -90,9 +121,8 @@
                 $for(ingredients.list)$
                 <li>
                   <button class="recipe-ingredient-toggle" type="button" aria-pressed="false">
-                    <span>$ingredients.list.name$</span>
-                    $if(ingredients.list.amount)$<span>: $ingredients.list.amount$ $if(ingredients.list.unit)$$ingredients.list.unit$$endif$</span>$endif$
-                    $if(ingredients.list.notes)$<span>$ingredients.list.notes$</span>$endif$
+                    <span>$ingredients.list.name$$if(ingredients.list.notes)$ $ingredients.list.notes$$endif$</span>
+                    $if(ingredients.list.amount)$<span class="recipe-ingredient-quantity">$ingredients.list.amount$ $if(ingredients.list.unit)$$ingredients.list.unit$$endif$</span>$endif$
                   </button>
                 </li>
                 $endfor$
@@ -102,9 +132,8 @@
             $for(ingredients.list)$
             <li>
               <button class="recipe-ingredient-toggle" type="button" aria-pressed="false">
-                <span>$ingredients.list.name$</span>
-                $if(ingredients.list.amount)$<span>: $ingredients.list.amount$ $if(ingredients.list.unit)$$ingredients.list.unit$$endif$</span>$endif$
-                $if(ingredients.list.notes)$<span>$ingredients.list.notes$</span>$endif$
+                <span>$ingredients.list.name$$if(ingredients.list.notes)$ $ingredients.list.notes$$endif$</span>
+                $if(ingredients.list.amount)$<span class="recipe-ingredient-quantity">$ingredients.list.amount$ $if(ingredients.list.unit)$$ingredients.list.unit$$endif$</span>$endif$
               </button>
             </li>
             $endfor$
@@ -115,7 +144,7 @@
         </div>
         <!-- End of ingredients -->
         <!-- Instructions -->
-        <div class="small-12 large-8 columns">
+        <div class="small-12 medium-5 large-7 columns">
           $if(instructions)$
           <div id="preparation">
             <h3 class="titleBackGrey mb5 recipe-section-heading">Instruktioner</h3>
