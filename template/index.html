@@ -25,7 +25,7 @@
       grid-template-columns: auto minmax(0, 1fr) auto;
       column-gap: .5rem;
       align-items: start;
-      color: inherit;
+      color: #000;
       font: inherit;
     }
 
@@ -41,7 +41,8 @@
     .recipe-ingredient-quantity {
       text-align: right;
       white-space: nowrap;
-      font-weight: 700;
+      font-weight: 500;
+      text-shadow: 0 0 .25px currentColor;
     }
 
     .recipe-ingredient-toggle[aria-pressed="true"] {
@@ -49,8 +50,8 @@
     }
 
     .recipe-ingredient-toggle[aria-pressed="true"]::before {
-      background: #777 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 6l3 3 5-6' fill='none' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E") center / .625em no-repeat;
-      border-color: #777;
+      background: var(--recipe-accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 6l3 3 5-6' fill='none' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E") center / .625em no-repeat;
+      border-color: var(--recipe-accent);
     }
 
     .recipe-ingredient-toggle[aria-pressed="true"] > span {
@@ -58,7 +59,8 @@
     }
 
     .recipe-ingredient-toggle[aria-pressed="true"] .recipe-ingredient-quantity {
-      font-weight: normal;
+      font-weight: 400;
+      text-shadow: none;
     }
 
     .recipe-ingredient-toggle:focus-visible {
