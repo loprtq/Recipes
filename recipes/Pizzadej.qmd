@@ -52,7 +52,7 @@ ingredients:
       - amount: 8-10
         unit: blade
         name: Frisk basilikum
-      - amount: ½
+      - amount: 0.5
         unit: dl
         name: Olivenolie
       - amount: 1

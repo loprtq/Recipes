@@ -48,7 +48,7 @@ ingredients:
       unit: g
       name: Julekrydderiblanding
       note: (ingefær, kardemomme, kanel, hvid peber)
-    - amount: ½
+    - amount: 0.5
       unit: tsk
       name: Bagepulver
 

@@ -36,7 +36,7 @@ ingredients:
       - amount: 1.5
         unit: tsk
         name: Salt
-      - amount: ½
+      - amount: 0.5
         unit: tsk
         name: Sukker
       - amount: 3
@@ -48,7 +48,7 @@ ingredients:
       - amount: 300
         unit: g
         name: Hvedemel
-        
+
 instructions:
   - list:
       - Rør gæren ud i vandet. Tilsæt salt, sukker og olie

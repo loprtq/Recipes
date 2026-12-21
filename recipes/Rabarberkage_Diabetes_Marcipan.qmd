@@ -57,16 +57,16 @@ ingredients:
 
   - group: Pynt
     list:
-      - amount: ½
+      - amount: 0.5
         unit: tsk
         name: Sødemiddel
-      - amount: ½
+      - amount: 0.5
         unit: tsk
         name: Kanel
       - amount: 13
         unit: g
         name: Mandler
-        
+
 instructions:
   - list:
       - Pisk æg, sødemiddel og vaniljesukker luftigt. Riv marcipanen, og rør den i sammen med mælken

@@ -55,16 +55,15 @@ ingredients:
       - amount: 2.5
         unit: dl
         name: Squash
-        notes: (revet)
       - amount: 250
         unit: g
         name: Ananas
-        notes: (tern)
 
 instructions:
   - list:
       - Pisk æg og sukker lyst og luftigt
       - Bland vaniljesukker, bagepulver, salt, kanel, natron og mel, og vend det i æggemassen
+      - Riv squashen, og pres væsken ud. Hak ananasen i små tern
       - Rør squash og ananas i
       - Hæld dejen i en bradepande, og bag ved 175 °C i ca. 60 minutter
 ---

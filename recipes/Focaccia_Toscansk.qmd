@@ -27,7 +27,7 @@ summary: Blødt italiensk fladbrød med olivenolie og salt.
 
 ingredients:
   - list:
-      - amount: ½
+      - amount: 0.5
         unit: l
         name: Vand
       - amount: 50
@@ -39,7 +39,7 @@ ingredients:
       - amount: 500
         unit: g
         name: Mel
-      - amount: ½
+      - amount: 0.5
         unit: dl
         name: Olivenolie
       - amount: 1

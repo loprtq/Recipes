@@ -24,7 +24,7 @@ servings:
   - value: 1
     unit: Kage
   
-summary: "."
+summary: Banan- og limekage med citrusglasur.
 
 ingredients:
   - group: Kage
@@ -64,13 +64,12 @@ ingredients:
 instructions:
   - list:
     - Tænd ovnen på 175 grader
-    - Pisk sukker og smør sammen. Sørg for at smøret er blevet blødgjort
+    - Pisk sukker og bødgjort smør sammen
     - Pisk æg i ét ad gangen
     - Bland mel, bagepulver og vaniljesukker, og vend det i dejen
     - Riv limeskallen, og pres saften
-    - Mos bananerne
-    - Rør bananer og halvdelen af limeskallen og limesaften i dejen
+    - Mos bananerne og rør dem og halvdelen af limeskallen og limesaften i dejen
     - Hæld dejen i en aflang, smurt form, og bag den i ca. 45 minutter
     - Afkøl kagen i formen på en rist
-    - Rør flormelis og resten af limesaften sammen, og fordel det og resten af limeskallen over den afkølede kage
+    - Rør flormelis og resten af limesaften sammen, og fordel det og resten af limeskallen over kagen
 ---

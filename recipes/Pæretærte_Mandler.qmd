@@ -48,7 +48,8 @@ ingredients:
         name: Sukker
       - amount: 4
         unit: stk
-        name: Modne pærer
+        name: Pærer
+        notes: (modne)
       - amount: 50
         unit: g
         name: Mandelflager
