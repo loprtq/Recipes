@@ -1,0 +1,98 @@
+---
+format:
+  html:
+    theme: none
+    template: ../template/index.html
+    css: ../template/index.css
+
+title: Bistik
+categories: [Brød og bagværk]
+difficulty: Medium
+time:
+  - group: Prep
+    list:
+      - value: 30
+        unit: minutter
+  - group: Cook
+    list:
+      - value: 25
+        unit: minutter
+servings:
+  - value: 1
+    unit: langpande
+summary: Ingeborgs bistik med en gærdejsbund, smørfyld, flødekagecreme og hakkede mandler.
+
+ingredients:
+  - group: Dej
+    list:
+      - amount: 1
+        unit: pk
+        name: Gær
+      - amount: 1
+        unit: ?
+        name: ?
+      - amount: 2.5
+        unit: dl
+        name: Mælk
+      - amount: 500
+        unit: g
+        name: Mel
+      - amount: 75
+        unit: g
+        name: Sukker
+      - amount: 3
+        unit: tsk
+        name: Vaniljesukker
+      - amount: 50
+        unit: g
+        name: Smør/Margerine
+
+  - group: Fyld
+    list:
+      - amount: 100
+        unit: g
+        name: Margerine
+      - amount: 200
+        unit: g
+        name: Smør
+      - amount: 3
+        unit: tsk
+        name: Vaniljesukker
+      - amount: 2
+        unit: spsk
+        name: Mælk
+      - amount: 150
+        unit: g
+        name: Mandler
+
+  - group: Creme
+    list:
+      - amount: 3
+        unit: dl
+        name: Fløde
+      - amount: 1
+        unit: dl
+        name: Mælk
+      - amount: 2
+        unit: stk
+        name: Æggeblommer
+      - amount: 2
+        unit: spsk
+        name: Maizena
+      - amount: 2
+        unit: tsk
+        name: Sukker
+      - amount: 2
+        unit: tsk
+        name: Vaniljesukker
+
+instructions:
+  - list:
+      - Rør gær og salt i den lune mælk
+      - Tilsæt mel, sukker, vaniljesukker og smør/margarine. Ælt dejen godt og lad den hæve i 30 minutter
+      - Rør margarine, smør, vaniljesukker og mælk sammen til fyldet
+      - Tryk dejen ud i en langpande. Fordel fyldet over dejen og drys med hakkede mandler
+      - Bag kagen ved 200-225 °C i ca. 20-25 minutter
+      - Kog fløde, mælk, æggeblommer, maizena, sukker og vaniljesukker sammen under omrøring, til cremen er tyknet
+      - Lad kagen afkøle, og smør eller fordel cremen på toppen. Smagen kan eventuelt afrundes med vanilje eller citronsaft
+---
