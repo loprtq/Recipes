@@ -20,7 +20,7 @@ time:
 servings:
   - value: 1
     unit: langpande
-summary: Ingeborgs bistik med en gærdejsbund, smørfyld, flødekagecreme og hakkede mandler.
+summary: Bistik med en gærdejsbund, smørfyld, flødekagecreme og hakkede mandler.
 
 ingredients:
   - group: Dej
