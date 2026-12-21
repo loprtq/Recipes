@@ -24,6 +24,7 @@ servings:
   - value: 28
     unit: muffins
 summary: Friske muffins med hindbær, citron og et strejf af timian.
+
 ingredients:
   - list:
       - amount: 2
@@ -38,13 +39,13 @@ ingredients:
       - amount: 2
         unit: tsk
         name: Bagepulver
-      - amount: ½
+      - amount: 0.5
         unit: tsk
         name: Salt
       - amount: 2
         unit: tsk
         name: Timian
-      - amount: 1¼
+      - amount: 1.25
         unit: dl
         name: Sukker
       - amount: 1
@@ -53,10 +54,11 @@ ingredients:
         notes: (skal)
       - amount: 185
         unit: g
-        name: Smeltet smør
+        name: Smør
       - amount: 28
         unit: stk
         name: Hindbær
+        
 instructions:
   - list:
       - Pisk æggene med sukker. Bland mælk, mel, bagepulver, salt og timian i

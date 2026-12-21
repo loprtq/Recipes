@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: tærte
 summary: Pæretærte med mandelflager og citron.
+
 ingredients:
   - list:
       - amount: 4
@@ -51,8 +52,9 @@ ingredients:
       - amount: 50
         unit: g
         name: Mandelflager
+
 instructions:
-  - list:-
+  - list:
       - Rør æggeblommerne sammen med smørret, og tilsæt citronskal
       - Bland mel, sukker og bagepulver, og rør det i dejen
       - Pisk æggehviderne stive, og vend dem forsigtigt i dejen

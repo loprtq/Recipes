@@ -25,6 +25,7 @@ servings:
     unit: Kage
   
 summary: "."
+
 ingredients:
   - group: Kage
     list:
@@ -51,7 +52,9 @@ ingredients:
       name: Lime
     - amount: 2
       unit: stk
-      name: Modne bananer
+      name: Bananer
+      notes: (modne)
+
   - group: Glasur
     list:
     - amount: 100
@@ -66,7 +69,7 @@ instructions:
     - Bland mel, bagepulver og vaniljesukker, og vend det i dejen
     - Riv limeskallen, og pres saften
     - Mos bananerne
-    - Rør bananer og halvdelen af limeskallen og -saften i dejen
+    - Rør bananer og halvdelen af limeskallen og limesaften i dejen
     - Hæld dejen i en aflang, smurt form, og bag den i ca. 45 minutter
     - Afkøl kagen i formen på en rist
     - Rør flormelis og resten af limesaften sammen, og fordel det og resten af limeskallen over den afkølede kage

@@ -28,6 +28,7 @@ servings:
   - value: 10
     unit: personer
 summary: Lagdelt isdessert med nøddebunde, jordbær og flødefyld.
+
 ingredients:
   - group: Nøddebunde
     list:
@@ -44,10 +45,6 @@ ingredients:
         unit: g
         name: Hasselnødder
         notes: (finthakkede)
-      - amount: 50
-        unit: g
-        name: Hvid chokolade
-        notes: (til pynt)
 
   - group: Isfyld
     list:
@@ -75,6 +72,7 @@ ingredients:
       - amount: 50
         unit: g
         name: Jordbær
+
 instructions:
   - list:
       - Pisk æggehvider og sukker stift. Vend mel og nødder i, og fordel dejen i tre cirkler på bagepapir

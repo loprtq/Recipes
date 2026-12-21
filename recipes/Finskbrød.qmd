@@ -24,6 +24,7 @@ servings:
   - value: 40
     unit: stk
 summary: Sprøde finskbrød med perlesukker og hakkede mandler.
+
 ingredients:
   - list:
       - amount: 350
@@ -38,10 +39,10 @@ ingredients:
       - amount: 1
         unit: stk
         name: Æg
-        notes: (til pensling)
       - amount: 1
         unit: portion
         name: Perlesukker og hakkede mandler
+
 instructions:
   - list:
       - Smuldr margarinen i melet, og ælt sukkeret i

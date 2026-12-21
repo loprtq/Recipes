@@ -23,13 +23,14 @@ time:
 servings:
   - value: 1
     unit: brød
-summary: Hvedebrød med olie, der får en lang hævetid. Opskrift fra Steffens
+summary: Hvedebrød med olie, der får en lang hævetid. Opskrift fra Steffens.
+
 ingredients:
   - list:
       - amount: 4
         unit: dl
         name: Vand
-      - amount: 1-2
+      - amount: 1.5
         unit: spsk
         name: Olie
       - amount: 25
@@ -44,6 +45,7 @@ ingredients:
       - amount: 500
         unit: g
         name: Mel
+
 instructions:
   - list:
       - Rør gæren ud i vandet, og tilsæt olie, salt og sukker

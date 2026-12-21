@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: kage
 summary: Gammeldags krydderkage med kanel og nelliker.
+
 ingredients:
   - list:
       - amount: 250
@@ -44,12 +45,13 @@ ingredients:
       - amount: 1
         unit: tsk
         name: Natron
-      - amount: 2-3
+      - amount: 3
         unit: tsk
         name: Kanel
       - amount: 1
         unit: tsk
         name: Nelliker
+        
 instructions:
   - list:
       - Rør sukker, æg og smeltet margarine sammen

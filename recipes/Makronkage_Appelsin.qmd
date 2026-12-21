@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: kage
 summary: Appelsinkage med makroner og et sprødt marengslag.
+
 ingredients:
   - group: Kage
     list:
@@ -39,11 +40,9 @@ ingredients:
       - amount: 100
         unit: g
         name: Mandler
-        notes: (finthakket)
       - amount: 50
         unit: g
         name: Rosiner
-        notes: (finthakket)
       - amount: 2
         unit: dl
         name: Olie
@@ -70,10 +69,11 @@ ingredients:
         unit: stk
         name: Appelsin
         notes: (saft)
+        
 instructions:
   - list:
       - Pisk æg og sukker lyst
-      - Rør mel, mandler, rosiner, olie, bagepulver, vaniljesukker og appelsinskal i
+      - Rør mel, finthakkede mandler, finthakkede rosiner, olie, bagepulver, vaniljesukker og appelsinskal i
       - Hæld dejen i en smurt form, og bag ved 155 °C i 35-40 minutter
       - Pisk æggehvider og sukker stift, og smag til med appelsinsaft
       - Fordel marengsen på kagen, og bag yderligere ca. 5 minutter, til toppen er let gylden

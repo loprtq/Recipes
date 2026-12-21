@@ -24,6 +24,7 @@ servings:
   - value: 6-8
     unit: personer
 summary: Sprød mørdejsbund med fyld af citron, æg og smør.
+
 ingredients:
   - group: Dej
     list:
@@ -39,6 +40,7 @@ ingredients:
       - amount: 1
         unit: stk
         name: Æg
+
   - group: Fyld
     list:
       - amount: 2
@@ -53,11 +55,13 @@ ingredients:
       - amount: 100
         unit: g
         name: Smør
+
   - group: Pynt
     list:
-      - amount: 2½
+      - amount: 2.5
         unit: dl
         name: Piskefløde
+        
 instructions:
   - list:
       - Smuldr smørret i melet. Tilsæt flormelis og til sidst ægget, og saml dejen hurtigt

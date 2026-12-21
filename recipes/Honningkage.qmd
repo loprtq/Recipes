@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: kage
 summary: Honningkage med kærnemælk og citronskal.
+
 ingredients:
   - group: Dej
     list:
@@ -39,13 +40,13 @@ ingredients:
       - amount: 1
         unit: stk
         name: Æg
-      - amount: ¼
-        unit: l
+      - amount: 0.25
+        unit: L
         name: Kærnemælk
       - amount: 500
         unit: g
         name: Mel
-      - amount: ½
+      - amount: 0.5
         unit: tsk
         name: Bagepulver
       - amount: 1
@@ -61,6 +62,7 @@ ingredients:
         unit: stk
         name: Citron
         notes: (skal)
+        
 instructions:
   - list:
       - Varm sirup og margarine sammen ved svag varme, og lad blandingen køle af

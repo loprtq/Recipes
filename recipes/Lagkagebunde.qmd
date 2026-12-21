@@ -24,6 +24,7 @@ servings:
   - value: 2
     unit: bunde
 summary: Luftige lagkagebunde med kartoffelmel.
+
 ingredients:
   - list:
       - amount: 4
@@ -32,15 +33,16 @@ ingredients:
       - amount: 1
         unit: kop
         name: Sukker
-      - amount: ¾
+      - amount: 0.75
         unit: kop
         name: Kartoffelmel
       - amount: 1
         unit: spsk
         name: Bagepulver
-      - amount: ¼
+      - amount: 0.25
         unit: kop
         name: Vand
+
 instructions:
   - list:
       - Pisk æg og sukker lyst og luftigt

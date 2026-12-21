@@ -5,7 +5,7 @@ format:
     template: ../template/index.html
     css: ../template/index.css
 
-title: Tyk kage
+title: Julekage
 categories: [Brød og bagværk]
 course: Dessert
 cuisine: Bagning
@@ -23,7 +23,8 @@ time:
 servings:
   - value: 1
     unit: kage
-summary: En gammeldags, let syrlig kage med rosiner fra en opskrift dateret 1913.
+summary: En gammeldags, let syrlig kage med rosiner.
+
 ingredients:
   - group: Dej
     list:
@@ -39,7 +40,7 @@ ingredients:
       - amount: 2
         unit: stk
         name: Æg
-      - amount: 1¼
+      - amount: 1.25
         unit: dl
         name: Piskefløde
       - amount: 50
@@ -48,18 +49,19 @@ ingredients:
       - amount: 1
         unit: stk
         name: Citron
-        notes: (fintrevet skal)
+        notes: (skal)
       - amount: 50
         unit: g
-        name: Sukker
+        name: Sukol
       - amount: 50
         unit: g
         name: Rosiner
+
 instructions:
   - list:
       - Lun fløden let, og rør gæren ud i den
       - Smuldr margarinen i melet, og rør sukker og æg i
-      - Tilsæt gærblandingen, citronskal og rosiner, og rør dejen sammen
+      - Tilsæt gærblandingen, citronskal, sukol og rosiner, og rør dejen sammen
       - Hæld dejen i en smurt form, og lad den hæve til næsten dobbelt størrelse
       - Bag ved 200 °C i ca. 25 minutter, til kagen er gennembagt
 ---

@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: kransekage
 summary: Kransekagemasse af marcipan, flormelis og æggehvide, formet i ringe.
+
 ingredients:
   - list:
       - amount: 500
@@ -35,6 +36,7 @@ ingredients:
       - amount: 1
         unit: stk
         name: Æggehvide
+        
 instructions:
   - list:
       - Ælt marcipan og flormelis sammen, og arbejd æggehviden i lidt ad gangen, til massen er fast og smidig

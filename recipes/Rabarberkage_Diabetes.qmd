@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: kage
 summary: En mindre sødet rabarberkage med mandelmel og skummetmælk.
+
 ingredients:
   - list:
       - amount: 3
@@ -32,7 +33,7 @@ ingredients:
       - amount: 1
         unit: spsk
         name: Sødemiddel
-      - amount: ½
+      - amount: 0.5
         unit: dl
         name: Olie
       - amount: 150
@@ -44,7 +45,7 @@ ingredients:
       - amount: 20
         unit: g
         name: Sødemiddel
-      - amount: 1½
+      - amount: 1.5
         unit: tsk
         name: Bagepulver
       - amount: 1
@@ -53,24 +54,24 @@ ingredients:
       - amount: 300
         unit: g
         name: Rabarber
-        notes: (i små stykker)
 
   - group: Pynt
     list:
-      - amount: ½
+      - amount: 0.5
         unit: tsk
         name: Sødemiddel
-      - amount: ½
+      - amount: 0.5
         unit: tsk
         name: Kanel
       - amount: 1
         unit: portion
         name: Hakkede mandler eller mandelflager
+
 instructions:
   - list:
       - Pisk æg og sødemiddel sammen, og rør olie i
       - Bland mel, mandelmel, sødemiddel og bagepulver. Rør det i dejen sammen med mælken
-      - Vend rabarberstykkerne i dejen, og hæld den i en springform
+      - Vend finthakkede rabarberstykker i dejen, og hæld den i en springform
       - Drys med sødemiddel, kanel og mandler
       - Bag ved 200 °C i cirka 25-30 minutter
 ---

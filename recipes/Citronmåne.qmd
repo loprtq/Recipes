@@ -51,12 +51,12 @@ ingredients:
         name: Sukker
       - amount: 2
         unit: stk
-        name: Citroner
+        name: Citron
       - amount: 1
         unit: stk
         name: Appelsin
-      - amount: ½
-        unit: 
+      - amount: 0.5
+        unit: dl
         name: Flormelis
       
 instructions:

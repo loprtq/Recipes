@@ -24,6 +24,7 @@ servings:
   - value: 4-6
     unit: personer
 summary: Gærdej med fyld af marcipan og rosiner, formet som kringle.
+
 ingredients:
   - group: Dej
     list:
@@ -66,11 +67,10 @@ ingredients:
       - amount: 1
         unit: stk
         name: Æg
-        notes: (sammenpisket)
       - amount: 25
         unit: g
-        name: Mandler
-        notes: (flager)
+        name: Mandelflager
+
 instructions:
   - list:
       - Rør gæren ud i det kolde vand. Smuldr margarine i melet, tilsæt sukker og æg, og ælt det sammen med gæren

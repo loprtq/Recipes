@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: stk
 summary: Små sprøde nøddetoppe med chokolade på bunden.
+
 ingredients:
   - list:
       - amount: 250
@@ -38,6 +39,7 @@ ingredients:
       - amount: 1
         unit: portion
         name: Mørk chokolade
+
 instructions:
   - list:
       - Pisk æggehviderne stive

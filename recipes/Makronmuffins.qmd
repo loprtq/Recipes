@@ -24,6 +24,7 @@ servings:
   - value: 16-18
     unit: muffins
 summary: Søde muffins med knuste makroner og mandelsmag.
+
 ingredients:
   - list:
       - amount: 3
@@ -38,12 +39,13 @@ ingredients:
       - amount: 125
         unit: g
         name: Makroner
-      - amount: ½
+      - amount: 0.5
         unit: spsk
         name: Mandelolie
       - amount: 125
         unit: g
         name: Smør
+        
 instructions:
   - list:
       - Pisk æg og sukker lyst og luftigt

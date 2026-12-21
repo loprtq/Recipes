@@ -24,6 +24,7 @@ servings:
   - value: 40
     unit: småkager
 summary: Sprøde småkager med hasselnødder, formet med en gaffel.
+
 ingredients:
   - list:
       - amount: 250
@@ -35,12 +36,13 @@ ingredients:
       - amount: 375
         unit: g
         name: Mel
-      - amount: 1½
+      - amount: 1.5
         unit: tsk
         name: Bagepulver
-      - amount: 1½
+      - amount: 1.5
         unit: dl
         name: Hasselnødder
+        
 instructions:
   - list:
       - Rør smør og sukker sammen, og ælt mel, bagepulver og finthakkede hasselnødder i

@@ -24,6 +24,7 @@ servings:
   - value: 12
     unit: stk
 summary: Luftige vandbakkelser fyldt med flødeskum.
+
 ingredients:
   - list:
       - amount: 2
@@ -35,15 +36,16 @@ ingredients:
       - amount: 100
         unit: g
         name: Mel
-      - amount: ¼
+      - amount: 0.25
         unit: tsk
         name: Salt
-      - amount: 2-3
+      - amount: 2
         unit: stk
         name: Æg
       - amount: 2
         unit: dl
         name: Piskefløde
+      
 instructions:
   - list:
       - Bring vand og smør i kog. Tag gryden af varmen, og rør melet og saltet i på én gang

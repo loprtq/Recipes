@@ -25,6 +25,7 @@ servings:
     unit: Kage
   
 summary: "."
+
 ingredients:
   - list:
     - amount: 125
@@ -40,7 +41,6 @@ ingredients:
     - amount: 200
       unit: g
       name: Speltmel
-      note: (Sigtet)
     - amount: 75
       unit: g
       name: Boghvedemel
@@ -56,7 +56,7 @@ instructions:
   - list:
     - Rør sukker og smør med en hvid dejskraber
     - Tilsæt æg og rør sammen
-    - Bland krydderier, bagepulver og mel og tilsæt til smørblandingen. Ælt dejen sammen.
-    - Tril dejen til pebernødder eller udrul i ca. 3 mm. tykkelse og udstik til peberkager.
-    - Bag kagerne 12-14 minutter ved 170 grader og herefter evt. tørring ved 100 grader.
+    - Bland krydderier, bagepulver og mel og tilsæt til smørblandingen. Ælt dejen sammen
+    - Tril dejen til pebernødder eller udrul i ca. 3 mm. tykkelse og udstik til peberkager
+    - Bag kagerne 12-14 minutter ved 170 grader og herefter evt. tørring ved 100 grader
 ---

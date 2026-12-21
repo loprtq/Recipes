@@ -28,6 +28,7 @@ servings:
   - value: 4
     unit: portioner
 summary: Fløjlsblød flødedessert med frisk jordbærpuré.
+
 ingredients:
   - group: Panna cotta
     list:
@@ -56,6 +57,7 @@ ingredients:
         unit: stk
         name: Citron
         notes: (saft, efter smag)
+        
 instructions:
   - list:
       - Læg husblassen i blød i koldt vand

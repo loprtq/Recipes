@@ -41,7 +41,7 @@ ingredients:
       - amount: 3
         unit: dl
         name: Mel
-      - amount: ¼
+      - amount: 0.25
         unit: tsk
         name: Salt
       - amount: 1
@@ -54,6 +54,7 @@ ingredients:
       - amount: 50
         unit: g
         name: Mandler/chokolade
+        
 instructions:
   - list:
       - Pisk æg og sukker lyst. Rør olie, cremefraiche og citronsaft og citronskal i

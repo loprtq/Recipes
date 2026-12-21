@@ -25,6 +25,7 @@ servings:
     unit: Kage
   
 summary: "."
+
 ingredients:
   - list:
     - amount: 250
@@ -34,14 +35,14 @@ ingredients:
       unit: g
       name: Sukker
     - amount: 1
-      unit: "?"
+      unit: tsk?
       name: Kanel
     - amount: 2
       unit: stk
       name: Æg
     - amount: 1
       unit: tsk
-      name: "?"
+      name: Hjortetaksalt
 
 instructions:
   - list:

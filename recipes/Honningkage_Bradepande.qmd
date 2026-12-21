@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: bradepandekage
 summary: Honningkage med appelsinskal og chokolade.
+
 ingredients:
   - list:
       - amount: 500
@@ -42,12 +43,13 @@ ingredients:
       - amount: 1
         unit: stk
         name: Æg
-      - amount: ½
+      - amount: 0.5
         unit: tsk
         name: Natron
       - amount: 1
         unit: portion
         name: Rosiner
+
 instructions:
   - list:
       - Varm honning, smør og sukker forsigtigt sammen, til det er smeltet, og lad blandingen køle lidt af

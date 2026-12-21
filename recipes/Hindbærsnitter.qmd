@@ -24,6 +24,7 @@ servings:
   - value: 12
     unit: stk.
 summary: Sprøde mørdejslag med hindbærfyld og glasur.
+
 ingredients:
   - group: Dej
     list:
@@ -45,9 +46,10 @@ ingredients:
       - amount: 150
         unit: g
         name: Smør
-      - amount: ¼
+      - amount: 0.25
         unit: dl
         name: Vand
+
   - group: Fyld og pynt
     list:
       - amount: 200
@@ -62,6 +64,7 @@ ingredients:
       - amount: 1
         unit: portion
         name: Krymmel
+        
 instructions:
   - list:
       - Bland mel, mandelmel, sukker, vaniljesukker og bagepulver

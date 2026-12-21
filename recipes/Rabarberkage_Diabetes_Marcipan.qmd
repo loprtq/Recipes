@@ -5,7 +5,7 @@ format:
     template: ../template/index.html
     css: ../template/index.css
 
-title: Diabetesvenlig rabarberkage med marcipan
+title: Rabarberkage med marcipan
 categories: [Brød og bagværk]
 course: Dessert
 cuisine: Dansk
@@ -23,7 +23,8 @@ time:
 servings:
   - value: 1
     unit: kage
-summary: Rabarberkage sødet med sødemiddel og med marcipan i dejen.
+summary: Diabetesvenlig rabarberkage sødet med sødemiddel og med marcipan i dejen.
+
 ingredients:
   - list:
       - amount: 2
@@ -32,7 +33,7 @@ ingredients:
       - amount: 25
         unit: g
         name: Sødemiddel
-      - amount: ½
+      - amount: 0.5
         unit: tsk
         name: Vaniljesukker
       - amount: 25
@@ -47,12 +48,13 @@ ingredients:
       - amount: 63
         unit: g
         name: Sødemiddel
-      - amount: ½
+      - amount: 0.5
         unit: tsk
         name: Bagepulver
       - amount: 150
         unit: g
         name: Rabarber
+
   - group: Pynt
     list:
       - amount: ½
@@ -64,6 +66,7 @@ ingredients:
       - amount: 13
         unit: g
         name: Mandler
+        
 instructions:
   - list:
       - Pisk æg, sødemiddel og vaniljesukker luftigt. Riv marcipanen, og rør den i sammen med mælken

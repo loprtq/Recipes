@@ -24,10 +24,11 @@ servings:
   - value: 1
     unit: tærte
 summary: Kvarkfyld med citron, mandler og kiksebund.
+
 ingredients:
   - group: Bund
     list:
-      - amount: ½
+      - amount: 0.5
         unit: dl
         name: Sukker
       - amount: 200
@@ -63,6 +64,7 @@ ingredients:
       - amount: 3
         unit: spsk
         name: Piskefløde
+        
 instructions:
   - list:
       - Bland ingredienserne til bunden, tryk dejen ud i en springform, og bag ved 200 °C i 20-30 minutter

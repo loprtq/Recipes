@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: kage
 summary: En enkel rabarberkage med sprød marengs på toppen.
+
 ingredients:
   - group: Dej
     list:
@@ -45,7 +46,7 @@ ingredients:
       - amount: 2
         unit: spsk
         name: Kærnemælk
-      - amount: 2-4
+      - amount: 4
         unit: dl
         name: Rabarber
         
@@ -54,7 +55,7 @@ ingredients:
       - amount: 1
         unit: stk
         name: Æggehvide
-      - amount: ½
+      - amount: 0.5
         unit: tsk
         name: Kanel
 instructions:

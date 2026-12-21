@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: brød
 summary: Blødt italiensk fladbrød med olivenolie og salt.
+
 ingredients:
   - list:
       - amount: ½
@@ -45,6 +46,7 @@ ingredients:
         unit: portion
         name: Olivenolie og groft salt
         notes: (til toppen)
+
 instructions:
   - list:
       - Rør gæren ud i lunkent vand sammen med saltet

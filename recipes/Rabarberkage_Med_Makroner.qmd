@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: kage
 summary: Rabarberkage med makroner og et sprødt sukkerlag.
+
 ingredients:
   - group: Dej
     list:
@@ -48,6 +49,7 @@ ingredients:
       - amount: 4
         unit: dl
         name: Rabarber
+
   - group: Drys
     list:
       - amount: 2
@@ -56,6 +58,7 @@ ingredients:
       - amount: 1
         unit: tsk
         name: Kanel
+        
 instructions:
   - list:
       - Rør sukker og smør sammen, og pisk æggene i

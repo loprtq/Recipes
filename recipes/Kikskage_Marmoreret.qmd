@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: kage
 summary: Køleskabskage med chokolade, mandler, Grand Marnier og kiks.
+
 ingredients:
   - list:
       - amount: 400
@@ -47,6 +48,7 @@ ingredients:
       - amount: 25
         unit: stk
         name: Små kiks
+        
 instructions:
   - list:
       - Smelt chokoladen sammen med smørret ved svag varme

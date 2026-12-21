@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: kage
 summary: Blød citronkage med citronskal og sød sukkerlage.
+
 ingredients:
   - group: Kage
     list:
@@ -39,7 +40,7 @@ ingredients:
       - amount: 200
         unit: g
         name: Mel
-      - amount: ½
+      - amount: 0.5
         unit: dl
         name: Mælk
       - amount: 2
@@ -62,6 +63,7 @@ ingredients:
       - amount: 2
         unit: spsk
         name: Sukker
+
 instructions:
   - list:
       - Pisk smør og sukker lyst. Tilsæt æggene ét ad gangen

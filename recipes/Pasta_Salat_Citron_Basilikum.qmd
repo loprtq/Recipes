@@ -24,6 +24,7 @@ servings:
   - value: 6
     unit: portioner
 summary: Kold pastasalat med tomat, peberfrugt og citron-basilikumdressing.
+
 ingredients:
   - list:
       - amount: 500
@@ -54,6 +55,7 @@ ingredients:
       - amount: 1
         unit: bundt
         name: Frisk basilikum
+        
 instructions:
   - list:
       - Kog pastaen efter pakkens anvisning

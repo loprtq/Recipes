@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: tærtebund
 summary: Enkel mørdejsbund til tærter og desserter.
+
 ingredients:
   - list:
       - amount: 150
@@ -39,6 +40,7 @@ ingredients:
         unit: stk
         name: Æggeblomme
         notes: (eller 2 spsk fløde)
+        
 instructions:
   - list:
       - Smuldr smørret i melet, og bland flormelis i

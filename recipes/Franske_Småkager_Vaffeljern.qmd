@@ -24,6 +24,7 @@ servings:
   - value: 30
     unit: småkager
 summary: Sprøde småkager bagt gyldne i et vaffeljern.
+
 ingredients:
   - list:
       - amount: 200
@@ -38,6 +39,7 @@ ingredients:
       - amount: 250
         unit: g
         name: Mel
+        
 instructions:
   - list:
       - Rør smør, flormelis og vaniljesukker sammen

@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: kage
 summary: Saftig blåbærkage med marcipan og hvid chokolade.
+
 ingredients:
   - list:
       - amount: 200
@@ -44,6 +45,7 @@ ingredients:
       - amount: 150
         unit: g
         name: Blåbær
+
 instructions:
   - list:
       - Riv marcipanen, og rør den sammen med sukkeret

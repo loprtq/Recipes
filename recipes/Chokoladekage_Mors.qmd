@@ -53,7 +53,6 @@ ingredients:
       - amount: 1
         unit: portion
         name: Smørcreme
-        notes: (lav efter foretrukken opskrift)
       - amount: 1
         unit: portion
         name: Flødeskum
@@ -65,7 +64,6 @@ ingredients:
       - amount: 1
         unit: portion
         name: Chokolade
-        notes: (revet)
 instructions:
   - list:
       - Pisk æg og sukker lyst og luftigt

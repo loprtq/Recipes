@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: brød
 summary: Focaccia med durumhvede og olivenolie.
+
 ingredients:
   - list:
       - amount: 25
@@ -32,7 +33,7 @@ ingredients:
       - amount: 3
         unit: dl
         name: Lunkent vand
-      - amount: 1½
+      - amount: 1.5
         unit: tsk
         name: Salt
       - amount: ½
@@ -47,6 +48,7 @@ ingredients:
       - amount: 300
         unit: g
         name: Hvedemel
+        
 instructions:
   - list:
       - Rør gæren ud i vandet. Tilsæt salt, sukker og olie

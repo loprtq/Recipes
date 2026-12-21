@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: kage
 summary: Appelsinkage med frisk appelsinsaft og revet citrusskal.
+
 ingredients:
   - group: Dej
     list:
@@ -45,14 +46,15 @@ ingredients:
       - amount: 1
         unit: stk
         name: Citron
-        notes: (revet skal)
+        notes: (skal)
       - amount: 2
         unit: stk
         name: Appelsiner
-        notes: (revet skal)
+        notes: (skal)
       - amount: 1
         unit: dl
         name: Appelsinsaft
+
   - group: Glasur
     list:
       - amount: 1
@@ -61,10 +63,11 @@ ingredients:
       - amount: 2
         unit: dl
         name: Appelsin- og citronsaft
+
 instructions:
   - list:
       - Pisk sukker og margarine sammen, og pisk æg i ét ad gangen
-      - Rør mel og bagepulver i sammen med citrusskaller og appelsinsaft
+      - Rør mel og bagepulver i sammen med citronskal, appelsinskaller og appelsinsaft
       - Hæld dejen i en smurt randform, og bag ved 180 °C, til kagen er gennembagt
       - Varm sukker, citronsaft og appelsinsaft sammen til en sirup. Hæld den over den lune kage, og lad den trække
 ---

@@ -24,6 +24,7 @@ servings:
   - value: 12
     unit: cupcakes
 summary: Små hindbærkager med hvid chokolade og hindbærcreme.
+
 ingredients:
   - group: Kager
     list:
@@ -35,20 +36,19 @@ ingredients:
         name: Æg
       - amount: 125
         unit: g
-        name: Blødt smør
+        name: Smør
       - amount: 125
         unit: g
         name: Mel
       - amount: 3
         unit: spsk
-        name: Hakkede mandler
+        name: Mandler
       - amount: 1
         unit: tsk
         name: Bagepulver
       - amount: 50
         unit: g
         name: Hvid chokolade
-        notes: (hakket)
       - amount: 100
         unit: g
         name: Hindbær
@@ -64,9 +64,10 @@ ingredients:
       - amount: 300
         unit: g
         name: Flormelis
+
 instructions:
   - list:
-      - Pisk sukker og æg sammen. Rør smørret i, og vend mel, mandler og bagepulver i
+      - Pisk sukker og æg sammen. Rør blødjort smør i, og vend mel, hakkede mandler og bagepulver i
       - Vend hakket hvid chokolade og hindbær forsigtigt i dejen
       - Fordel dejen i muffinsforme, og bag ved 175 °C i ca. 25 minutter. Afkøl helt
       - Kog hindbær kort med lidt vand, og mos dem. Pisk smør og flormelis cremet, og rør hindbærmosen i

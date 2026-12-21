@@ -24,6 +24,7 @@ servings:
   - value: 30-40
     unit: boller
 summary: Koldhævede grove boller med kerner og kardemomme.
+
 ingredients:
   - list:
       - amount: 1
@@ -35,19 +36,19 @@ ingredients:
       - amount: 1
         unit: dl
         name: Kerner
-      - amount: ½
+      - amount: 0.5
         unit: dl
         name: Solsikkekerner
-      - amount: ½
+      - amount: 0.5
         unit: dl
         name: Sesamfrø
-      - amount: ½
+      - amount: 0.5
         unit: dl
         name: Hørfrø
-      - amount: ½-1
+      - amount: 0.5
         unit: dl
         name: Olie
-      - amount: 1½
+      - amount: 1.5
         unit: spsk
         name: Salt
       - amount: 1
@@ -56,6 +57,7 @@ ingredients:
       - amount: 1
         unit: brev
         name: Tørgær
+
 instructions:
   - list:
       - Lun mælken, og rør kardemomme, kerner, olie og salt i

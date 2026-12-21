@@ -24,6 +24,7 @@ servings:
   - value: 3
     unit: stænger
 summary: Gærkringle med marcipanremonce, samlet i tre stænger.
+
 ingredients:
   - group: Dej
     list:
@@ -47,7 +48,7 @@ ingredients:
         name: Æg
       - amount: 1
         unit: dl
-        name: Lunkent vand
+        name: Vand
 
   - group: Fyld
     list:
@@ -66,7 +67,6 @@ ingredients:
       - amount: 1
         unit: stk
         name: Æble
-        notes: (revet)
 
   - group: Pensling og pynt
     list:
@@ -76,9 +76,10 @@ ingredients:
       - amount: 1
         unit: portion
         name: Nøddeflager og rørsukker
+
 instructions:
   - list:
-      - Rør gæren ud i vandet. Smuldr margarinen i melet, og ælt sukker, salt og æg i
+      - Rør gæren ud i lunkent vand. Smuldr margarinen i melet, og ælt sukker, salt og æg i
       - Lad dejen hæve ca. 20 minutter
       - Rør sukker, marcipan, smør og mel sammen til remonce, og vend det revne æble i
       - Del dejen i tre stykker, rul dem ud, og fordel fyldet på midten. Fold dejen om fyldet

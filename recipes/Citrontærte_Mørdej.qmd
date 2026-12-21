@@ -38,7 +38,7 @@ ingredients:
         name: Bagepulver
       - amount: 150
         unit: g
-        name: Blødt smør
+        name: Smør
 
   - group: Fyld
     list:
@@ -55,9 +55,10 @@ ingredients:
         unit: stk
         name: Citroner
         notes: (saft og skal)
+
 instructions:
   - list:
-      - Smuldr smørret i mel, sukker og bagepulver. Saml dejen, og tryk den ud i en tærteform
+      - Smuldr blødgjort smør i mel, sukker og bagepulver. Saml dejen, og tryk den ud i en tærteform
       - Forbag bunden ved 200 °C i 15-20 minutter
       - Pisk sukker og æg sammen. Rør fløde, citronsaft og citronskal i
       - Hæld fyldet i den forbagte bund, og bag ved 200 °C i 20-25 minutter, til fyldet har sat sig

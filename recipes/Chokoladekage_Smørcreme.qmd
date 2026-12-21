@@ -33,13 +33,13 @@ ingredients:
       - amount: 3
         unit: stk
         name: Æg
-      - amount: 1½
+      - amount: 1.5
         unit: kop
         name: Sukker
       - amount: 2
         unit: kop
         name: Mel
-      - amount: ½
+      - amount: 0.5
         unit: kop
         name: Kartoffelmel
       - amount: 3
@@ -56,7 +56,6 @@ ingredients:
       - amount: 1
         unit: portion
         name: Smørcreme
-        notes: (smør og sukker røres sammen; smag til med vanilje)
 instructions:
   - list:
       - Pisk æg og sukker sammen, og rør den smeltede margarine i

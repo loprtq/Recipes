@@ -24,6 +24,7 @@ servings:
   - value: 16
     unit: boller
 summary: Diabetesvenlige gærboller sødet med sødemiddel i stedet for sukker.
+
 ingredients:
   - list:
       - amount: 4
@@ -41,9 +42,10 @@ ingredients:
       - amount: 650
         unit: g
         name: Mel
-      - amount: ½
+      - amount: 0.5
         unit: spsk
         name: Salt
+        
 instructions:
   - list:
       - Lun mælken, og rør gæren ud i den. Rør olie og sødemiddel i

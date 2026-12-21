@@ -25,6 +25,7 @@ servings:
     unit: Kage
 
 summary: "."
+
 ingredients:
   - group: Kage
     list:
@@ -51,7 +52,7 @@ ingredients:
     list:
     - amount: 160
       unit: g
-      name: Smeltet smør
+      name: Smør
     - amount: 450
       unit: g
       name: Flormelis

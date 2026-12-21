@@ -24,12 +24,13 @@ servings:
   - value: 3
     unit: pizzaer
 summary: Gærhævet pizzadej med enkel pizzasauce og forslag til fyld.
+
 ingredients:
   - group: Dej
     list:
-      - amount: 2½
+      - amount: 2.5
         unit: dl
-        name: Lunkent vand
+        name: Vand
       - amount: 15
         unit: g
         name: Gær
@@ -66,9 +67,10 @@ ingredients:
       - amount: 1
         unit: portion
         name: Rødløg, peberfrugt, champignon eller lign.
+
 instructions:
   - list:
-      - Rør gæren ud i det lunkne vand, og tilsæt salt og olie
+      - Rør gæren ud i lunkent vand, og tilsæt salt og olie
       - Ælt melet i lidt ad gangen, til dejen er smidig. Lad den hæve køligt i mindst 3 timer eller til næste dag
       - Blend tomater, basilikum, olie og salt til pizzasauce
       - Del dejen i tre, og form til pizzaer

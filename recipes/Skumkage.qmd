@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: kage
 summary: Kagebund med et luftigt lag af bagt marengs.
+
 ingredients:
   - group: Kagebund
     list:
@@ -43,9 +44,10 @@ ingredients:
       - amount: 1
         unit: kop
         name: Mælk
-      - amount: ½
+      - amount: 0.5
         unit: pakke
         name: Bagepulver
+
   - group: Marengs
     list:
       - amount: 4
@@ -55,6 +57,7 @@ ingredients:
       - amount: 250
         unit: g
         name: Sukker
+        
 instructions:
   - list:
       - Rør margarine og sukker sammen, og pisk æggeblommerne i

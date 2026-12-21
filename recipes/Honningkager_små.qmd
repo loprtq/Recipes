@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: portion
 summary: Små krydrede honningkager, der dyppes i chokolade, når de er afkølede.
+
 ingredients:
   - group: Dej
     list:
@@ -53,11 +54,13 @@ ingredients:
       - amount: 625
         unit: g
         name: Mel
+
   - group: Pynt
     list:
       - amount: 100
         unit: g
         name: Mørk chokolade
+        
 instructions:
   - list:
       - Varm honning, margarine og farin forsigtigt sammen, og lad blandingen køle lidt af

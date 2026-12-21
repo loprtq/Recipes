@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: kage
 summary: Citronkage med marcipan og hvid chokolade.
+
 ingredients:
   - list:
       - amount: 40
@@ -51,6 +52,7 @@ ingredients:
       - amount: 100
         unit: g
         name: Hvid chokolade
+        
 instructions:
   - list:
       - Rør smør, blød margarine og sukker sammen
