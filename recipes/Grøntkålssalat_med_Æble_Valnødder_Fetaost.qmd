@@ -21,8 +21,8 @@ time:
       - value: 0
         unit: minutter
 servings:
-  - value: 6
-    unit: portioner
+  - value: 1
+    unit: portion
 summary: Kold grøntkålssalat med æble, valnødder, fetaost og valgfri diverse.
 ingredients:
   - group: Grøntkål
