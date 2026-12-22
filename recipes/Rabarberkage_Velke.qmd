@@ -5,7 +5,7 @@ format:
     template: ../template/index.html
     css: ../template/index.css
 
-title: Rabarberkage (Velke)
+title: Rabarberkage
 categories: [Brød og bagværk]
 course: Dessert
 cuisine: Dansk
@@ -23,7 +23,8 @@ time:
 servings:
   - value: 1
     unit: kage
-summary: En enkel rabarberkage med sprød marengs på toppen.
+summary: Rabarberkage med sprød marengs på toppen. Opskrift fra Velke.
+
 ingredients:
   - group: Dej
     list:
@@ -45,23 +46,24 @@ ingredients:
       - amount: 2
         unit: spsk
         name: Kærnemælk
-      - amount: 2-4
+      - amount: 4
         unit: dl
         name: Rabarber
-        notes: (skåret i små stykker)
+        
   - group: Marengs
     list:
       - amount: 1
         unit: stk
         name: Æggehvide
-      - amount: ½
+      - amount: 0.5
         unit: tsk
         name: Kanel
+
 instructions:
   - list:
-      - Rør smør og sukker lyst. Tilsæt æggene et ad gangen.
-      - Bland mel og bagepulver, og rør det i dejen sammen med kærnemælken.
-      - Fordel dejen i en smurt springform, og læg rabarberstykkerne ovenpå.
-      - Pisk æggehviden stiv, og vend kanel i. Fordel marengsen over rabarberne.
-      - Bag ved 200 °C i cirka 10 minutter, til marengsen er gylden.
+      - Rør smør og sukker lyst; tilsæt æggene ét ad gangen
+      - Bland mel og bagepulver, og rør det i dejen sammen med kærnemælken
+      - Fordel dejen i en smurt springform, og læg småt skårede rabarberstykkerne ovenpå
+      - Pisk æggehviden stiv, og vend kanel i. Fordel marengsen over rabarberne
+      - Bag ved 200 °C i ca. 10 minutter, til marengsen er gylden
 ---

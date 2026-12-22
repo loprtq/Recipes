@@ -24,11 +24,12 @@ servings:
   - value: 1
     unit: brød
 summary: Blødt italiensk fladbrød med olivenolie og salt.
+
 ingredients:
   - list:
-      - amount: ½
+      - amount: 0.5
         unit: l
-        name: Lunkent vand
+        name: Vand
       - amount: 50
         unit: g
         name: Gær
@@ -38,18 +39,20 @@ ingredients:
       - amount: 500
         unit: g
         name: Mel
-      - amount: ½
+      - amount: 0.5
         unit: dl
         name: Olivenolie
       - amount: 1
         unit: portion
         name: Olivenolie og groft salt
         notes: (til toppen)
+
 instructions:
   - list:
-      - Rør gæren ud i vandet sammen med saltet.
-      - Tilsæt melet gradvist, og ælt til en smidig dej. Ælt olivenolien ind til sidst.
-      - Lad dejen hæve tildækket i cirka 30 minutter.
-      - Tryk dejen ud i en olieret bradepande. Dryp med olie, drys med groft salt, og lad den hæve igen.
-      - Bag ved 220 °C, til brødet er let gyldent og gennembagt.
+      - Rør gæren ud i lunkent vand sammen med saltet
+      - Tilsæt melet gradvist, og ælt til en smidig dej. Ælt olivenolien ind til sidst
+      - Lad dejen hæve tildækket i ca. 30 minutter
+      - Tryk dejen ud i en olieret bradepande
+      - Dryp med olie, drys med groft salt, og lad den hæve igen
+      - Bag ved 220 °C, til brødet er let gyldent og gennembagt
 ---

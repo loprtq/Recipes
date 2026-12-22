@@ -24,9 +24,10 @@ servings:
   - value: 16
     unit: boller
 summary: Bløde hvedeboller med mælk og margarine.
+
 ingredients:
   - list:
-      - amount: 2½
+      - amount: 2.5
         unit: dl
         name: Mælk
       - amount: 50
@@ -50,12 +51,12 @@ ingredients:
       - amount: 1
         unit: spsk
         name: Fløde
-        notes: (til pensling)
+
 instructions:
   - list:
-      - Lun mælken, og rør gæren ud i den.
-      - Smelt margarinen, og rør den i sammen med sukker, salt og æg.
-      - Ælt melet i lidt ad gangen, og ælt dejen godt. Lad den hæve tildækket i cirka 30 minutter.
-      - Form dejen til boller, og lad dem efterhæve, mens ovnen varmer op.
-      - Pensl med fløde, og bag ved 200 °C i 10-12 minutter.
+      - Lun mælken, og rør gæren ud i den
+      - Smelt margarinen, og rør den i sammen med sukker, salt og æg
+      - Ælt mel i lidt ad gangen, og ælt dejen godt. Lad dejen hæve tildækket i ca. 30 minutter
+      - Form dejen til boller, og lad dem efterhæve, mens ovnen varmer op
+      - Pensl med fløde, og bag ved 200 °C i 10-12 minutter
 ---

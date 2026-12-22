@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: bradepandekage
 summary: Krydret squashkage med ananas.
+
 ingredients:
   - group: Dej
     list:
@@ -33,7 +34,7 @@ ingredients:
       - amount: 250
         unit: g
         name: Sukker
-      - amount: 1½
+      - amount: 1.5
         unit: tsk
         name: Vaniljesukker
       - amount: 1
@@ -42,7 +43,7 @@ ingredients:
       - amount: 1
         unit: tsk
         name: Salt
-      - amount: 1½
+      - amount: 1.5
         unit: tsk
         name: Kanel
       - amount: 1
@@ -51,17 +52,18 @@ ingredients:
       - amount: 250
         unit: g
         name: Mel
-      - amount: 2½
+      - amount: 2.5
         unit: dl
-        name: Revet squash
+        name: Squash
       - amount: 250
         unit: g
         name: Ananas
-        notes: (i tern)
+
 instructions:
   - list:
-      - Pisk æg og sukker lyst og luftigt.
-      - Bland vaniljesukker, bagepulver, salt, kanel, natron og mel, og vend det i æggemassen.
-      - Rør squash og ananas i.
-      - Hæld dejen i en bradepande, og bag ved 175 °C i cirka 60 minutter.
+      - Pisk æg og sukker lyst og luftigt
+      - Bland vaniljesukker, bagepulver, salt, kanel, natron og mel, og vend det i æggemassen
+      - Riv squashen, og pres væsken ud. Hak ananasen i små tern
+      - Rør squash og ananas i
+      - Hæld dejen i en bradepande, og bag ved 175 °C i ca. 60 minutter
 ---
