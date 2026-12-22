@@ -43,7 +43,7 @@ ingredients:
       - amount: 2
         unit: tsk
         name: Bagepulver
-      - amount: 2-3
+      - amount: 3
         unit: stk
         name: Makroner
       - amount: 4

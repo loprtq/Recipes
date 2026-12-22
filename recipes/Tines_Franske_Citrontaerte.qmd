@@ -21,7 +21,7 @@ time:
       - value: 35
         unit: minutter
 servings:
-  - value: 6-8
+  - value: 6
     unit: personer
 summary: Sprød mørdejsbund med fyld af citron, æg og smør.
 

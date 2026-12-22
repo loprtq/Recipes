@@ -40,7 +40,7 @@ ingredients:
       - amount: 500
         unit: g
         name: Mel
-      - amount: 2-3
+      - amount: 3
         unit: spsk
         name: Olivenolie
 
@@ -49,7 +49,7 @@ ingredients:
       - amount: 2
         unit: dåser
         name: Hakkede tomater
-      - amount: 8-10
+      - amount: 10
         unit: blade
         name: Frisk basilikum
       - amount: 0.5

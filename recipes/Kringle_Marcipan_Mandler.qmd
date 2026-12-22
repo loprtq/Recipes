@@ -21,7 +21,7 @@ time:
       - value: 10
         unit: minutter
 servings:
-  - value: 4-6
+  - value: 4
     unit: personer
 summary: Gærdej med fyld af marcipan og rosiner, formet som kringle.
 

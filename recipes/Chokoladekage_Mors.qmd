@@ -39,7 +39,7 @@ ingredients:
       - amount: 2
         unit: spsk
         name: Vand
-      - amount: ¼
+      - amount: 0.25
         unit: tsk
         name: Bagepulver
       - amount: 2

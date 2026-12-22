@@ -21,7 +21,7 @@ time:
       - value: 25
         unit: minutter
 servings:
-  - value: 30-40
+  - value: 30
     unit: boller
 summary: Koldhævede grove boller med kerner og kardemomme.
 
@@ -30,7 +30,7 @@ ingredients:
       - amount: 1
         unit: l
         name: Sødmælk
-      - amount: 3-6
+      - amount: 5
         unit: tsk
         name: Kardemomme
       - amount: 1

@@ -21,7 +21,7 @@ time:
       - value: 15
         unit: minutter
 servings:
-  - value: 16-18
+  - value: 16
     unit: muffins
 summary: Søde muffins med knuste makroner og mandelsmag.
 
