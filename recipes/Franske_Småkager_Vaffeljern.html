@@ -1,0 +1,171 @@
+<html lang="da"><head>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-html/tabby.min.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-html-640605f58ae58ee79329c070719e555b.min.css" rel="stylesheet" append-hash="true" data-mode="light">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Franske småkager i vaffeljern</title>
+    <link rel="stylesheet" type="text/css" href="../template/index.css">
+    <style>
+    .recipe-ingredient-toggle,
+    .recipe-ingredient-group-toggle {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      background: none;
+      line-height: inherit;
+      text-align: left;
+    }
+
+    .recipe-ingredient-toggle {
+      color: inherit;
+      font: inherit;
+    }
+
+    .recipe-ingredient-toggle[aria-pressed="true"] {
+      color: #777;
+      text-decoration: line-through;
+    }
+
+    .recipe-ingredient-toggle:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body class="print">
+  <main class="row backwhite"><header id="title-block-header" class="quarto-title-block"></header>
+    <article class="recipe_main">
+      <nav class="recipe-home">
+        <a class="recipe-home-link" href="../index.html">Tilbage til opskrifter</a>
+      </nav>
+      <!-- Recipe infos -->
+      <h1>Franske småkager i vaffeljern</h1>
+      <div class="row recipe_infos">
+        <div id="recipeRight" class="small-12 columns">
+
+        <p>Sprøde småkager bagt gyldne i et vaffeljern.</p>
+        </div>
+      </div>
+      <!-- End of recipe infos -->
+      <!-- Technical infos -->
+      <div class="row">
+        <div class="small-12 columns mt4">
+          <ul class="menu expanded inline-datas">
+                        <li class="icon-man">
+              <span class="yield">30 småkager</span>
+            </li>
+            
+                        <li class="time-Prep icon-Prep">
+                            <span>20 minutter</span>
+              
+            </li>
+                        <li class="time-Cook icon-Cook">
+                            <span>20 minutter</span>
+              
+            </li>
+            
+                        <li class="icon-level">
+              <span>Nem</span>
+            </li>
+                      </ul>
+        </div>
+      </div>
+      <!-- End of technical infos -->
+      <div class="row">
+        <!-- Ingredients -->
+        <div class="small-12 large-4 columns recipe_ingredients">
+          <h3 class="titleBackGrey mb0 recipe-section-heading anchored">Ingredienser</h3>
+                    <ul>
+                                                <li>
+              <button class="recipe-ingredient-toggle" type="button" aria-pressed="false">
+                <span>Smør</span>
+                <span>: 200 g</span>
+                
+              </button>
+            </li>
+                        <li>
+              <button class="recipe-ingredient-toggle" type="button" aria-pressed="false">
+                <span>Flormelis</span>
+                <span>: 75 g</span>
+                
+              </button>
+            </li>
+                        <li>
+              <button class="recipe-ingredient-toggle" type="button" aria-pressed="false">
+                <span>Vaniljesukker</span>
+                <span>: 1 spsk</span>
+                
+              </button>
+            </li>
+                        <li>
+              <button class="recipe-ingredient-toggle" type="button" aria-pressed="false">
+                <span>Mel</span>
+                <span>: 250 g</span>
+                
+              </button>
+            </li>
+                                              </ul>
+                  </div>
+        <!-- End of ingredients -->
+        <!-- Instructions -->
+        <div class="small-12 large-8 columns">
+                    <div id="preparation">
+            <h3 class="titleBackGrey mb5 recipe-section-heading anchored">Instruktioner</h3>
+            <span>
+                                          <p class="p10 mb0"><span class="dblock bold txt-dark-gray step-counter"></span>Rør smør, flormelis og vaniljesukker sammen</p>
+                            <p class="p10 mb0"><span class="dblock bold txt-dark-gray step-counter"></span>Ælt melet i, og tril dejen til små kugler</p>
+                            <p class="p10 mb0"><span class="dblock bold txt-dark-gray step-counter"></span>Bag kuglerne i et varmt vaffeljern, til småkagerne er gyldne</p>
+              
+                          </span>
+          </div>
+                                      </div>
+      </div>
+    </article>
+  </main>
+  <script>
+    document.querySelectorAll(".recipe-ingredient-group-toggle").forEach(function (groupToggle) {
+      groupToggle.addEventListener("click", function () {
+        var group = groupToggle.closest(".recipe-ingredient-group");
+        var ingredients = Array.from(group.querySelectorAll(".recipe-ingredient-toggle"));
+        var shouldStrikeOut = ingredients.some(function (ingredient) {
+          return ingredient.getAttribute("aria-pressed") !== "true";
+        });
+
+        ingredients.forEach(function (ingredient) {
+          ingredient.setAttribute("aria-pressed", shouldStrikeOut);
+        });
+        groupToggle.setAttribute("aria-pressed", shouldStrikeOut);
+      });
+    });
+
+    document.querySelectorAll(".recipe-ingredient-toggle").forEach(function (ingredient) {
+      ingredient.addEventListener("click", function () {
+        var isPressed = ingredient.getAttribute("aria-pressed") !== "true";
+        ingredient.setAttribute(
+          "aria-pressed",
+          isPressed
+        );
+
+        var group = ingredient.closest(".recipe-ingredient-group");
+        if (group) {
+          var ingredients = Array.from(group.querySelectorAll(".recipe-ingredient-toggle"));
+          var groupToggle = group.querySelector(".recipe-ingredient-group-toggle");
+          var allPressed = ingredients.every(function (groupIngredient) {
+            return groupIngredient.getAttribute("aria-pressed") === "true";
+          });
+          groupToggle.setAttribute("aria-pressed", allPressed);
+        }
+      });
+    });
+  </script>
+
+
+</body></html>
