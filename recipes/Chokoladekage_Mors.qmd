@@ -39,7 +39,7 @@ ingredients:
       - amount: 2
         unit: spsk
         name: Vand
-      - amount: ¼
+      - amount: 0.25
         unit: tsk
         name: Bagepulver
       - amount: 2
@@ -53,7 +53,6 @@ ingredients:
       - amount: 1
         unit: portion
         name: Smørcreme
-        notes: (lav efter foretrukken opskrift)
       - amount: 1
         unit: portion
         name: Flødeskum
@@ -64,12 +63,13 @@ ingredients:
         name: Hakkede nødder
       - amount: 1
         unit: portion
-        name: Revet chokolade
+        name: Chokolade
 instructions:
   - list:
-      - Pisk æg og sukker lyst og luftigt. Vend mel, bagepulver, kakao og vaniljesukker i.
-      - Rør vandet i, og hæld dejen i en smurt springform.
-      - Bag ved cirka 170 °C i 25-30 minutter. Lad kagen køle helt af.
-      - Del kagen i lag, og fyld med smørcreme og flødeskum.
-      - Pynt med hakkede nødder og revet chokolade.
+      - Pisk æg og sukker lyst og luftigt
+      - Vend mel, bagepulver, kakao og vaniljesukker i
+      - Rør vandet i, og hæld dejen i en smurt springform
+      - Bag ved ca. 170 °C i 25-30 minutter. Lad kagen køle helt af
+      - Del kagen i lag, og fyld med smørcreme og flødeskum
+      - Pynt med hakkede nødder og revet chokolade
 ---

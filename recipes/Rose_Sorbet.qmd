@@ -28,6 +28,7 @@ servings:
   - value: 6
     unit: portioner
 summary: Let sorbet med duftende rosenblade.
+
 ingredients:
   - list:
       - amount: 6
@@ -36,7 +37,7 @@ ingredients:
       - amount: 225
         unit: g
         name: Sukker
-      - amount: ½
+      - amount: 0.5
         unit: tsk
         name: Vaniljesukker
       - amount: 2
@@ -44,12 +45,14 @@ ingredients:
         name: Usprøjtede rosenblade
       - amount: 2
         unit: spsk
-        name: Pasteuriserede æggehvider
+        name: Æggehvider
+        notes: (pasteuriserede)
+
 instructions:
   - list:
-      - Kog vand, sukker og vaniljesukker op, til sukkeret er opløst.
-      - Tag gryden af varmen, og lad rosenbladene trække i siruppen. Si bladene fra, og køl siruppen helt af.
-      - Frys siruppen i en egnet beholder. Rør i den under indfrysningen, eller kør den på en ismaskine.
-      - Pisk æggehviderne let og vend dem i sorbeten, når den begynder at sætte sig.
-      - Frys videre, til sorbeten er fast.
+      - Kog vand, sukker og vaniljesukker op, indtil sukkeret er opløst
+      - Tag gryden af varmen, og lad rosenbladene trække i siruppen. Si bladene fra, og køl siruppen helt af
+      - Frys siruppen i en egnet beholder. Rør i den under indfrysningen, eller kør den på en ismaskine
+      - Pisk æggehviderne let og vend dem i sorbeten, når den begynder at sætte sig
+      - Frys videre, til sorbeten er fast
 ---

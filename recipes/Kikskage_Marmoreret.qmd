@@ -24,6 +24,7 @@ servings:
   - value: 1
     unit: kage
 summary: Køleskabskage med chokolade, mandler, Grand Marnier og kiks.
+
 ingredients:
   - list:
       - amount: 400
@@ -35,7 +36,6 @@ ingredients:
       - amount: 100
         unit: g
         name: Mandler
-        notes: (hakkede)
       - amount: 5
         unit: spsk
         name: Piskefløde
@@ -48,10 +48,12 @@ ingredients:
       - amount: 25
         unit: stk
         name: Små kiks
+        
 instructions:
   - list:
-      - Smelt chokoladen sammen med smørret ved svag varme.
-      - Rør mandler, fløde, flormelis og Grand Marnier i.
-      - Læg kiks og chokoladeblanding lagvist i en form.
-      - Stil kagen på køl, til den er fast. Skær den i skiver, og servér eventuelt med friske bær.
+      - Smelt chokoladen sammen med smørret ved svag varme
+      - Rør hakkede mandler, fløde, flormelis og Grand Marnier i
+      - Læg kiks og chokoladeblanding lagvist i en form
+      - Stil kagen på køl, til den er fast
+      - Skær den i skiver, og servér eventuelt med friske bær
 ---
