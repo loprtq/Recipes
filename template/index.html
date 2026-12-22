@@ -21,18 +21,101 @@
     }
 
     .recipe-ingredient-toggle {
-      color: inherit;
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      column-gap: .5rem;
+      align-items: start;
+      color: #000;
       font: inherit;
+    }
+
+    .recipe-ingredient-toggle::before {
+      content: "";
+      width: .875em;
+      height: .875em;
+      margin-top: .3125em;
+      border: 1px solid currentColor;
+      border-radius: 50%;
+    }
+
+    .recipe-ingredient-quantity {
+      text-align: right;
+      white-space: nowrap;
+      font-weight: 500;
+      text-shadow: 0 0 .25px currentColor;
     }
 
     .recipe-ingredient-toggle[aria-pressed="true"] {
       color: #777;
+    }
+
+    .recipe-ingredient-toggle[aria-pressed="true"]::before {
+      background: var(--recipe-accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 6l3 3 5-6' fill='none' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E") center / .625em no-repeat;
+      border-color: var(--recipe-accent);
+    }
+
+    .recipe-ingredient-toggle[aria-pressed="true"] > span {
       text-decoration: line-through;
+    }
+
+    .recipe-ingredient-toggle[aria-pressed="true"] .recipe-ingredient-quantity {
+      font-weight: 400;
+      text-shadow: none;
     }
 
     .recipe-ingredient-toggle:focus-visible {
       outline: 2px solid currentColor;
       outline-offset: 2px;
+    }
+
+    .recipe-ingredients-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .5rem;
+      padding-right: 0;
+    }
+
+    .recipe-section-heading {
+      height: 2.5rem;
+      min-height: 2.5rem;
+      box-sizing: border-box;
+    }
+
+    .recipe-portion-controls {
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+      height: 2.5rem;
+      color: #333;
+    }
+
+    .recipe-portion-button {
+      align-self: stretch;
+      min-width: 2rem;
+      height: 100%;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      background: transparent;
+      color: #333;
+      font: 400 1.1rem/1 sans-serif;
+      text-align: center;
+    }
+
+    .recipe-portion-button:hover {
+      background: rgba(51, 51, 51, .06);
+      color: var(--recipe-accent);
+    }
+
+    .recipe-portion-button:focus-visible {
+      outline: 2px solid var(--recipe-accent);
+      outline-offset: -2px;
+    }
+
+    .recipe-portion-button:disabled {
+      color: #bbb;
+      cursor: not-allowed;
     }
   </style>
 </head>
@@ -56,19 +139,19 @@
         <div class="small-12 columns mt4">
           <ul class="menu expanded inline-datas">
             $if(servings)$$for(servings)$
-            <li class="icon-man">
-              <span class="yield">$servings.value$ $servings.unit$</span>
+            <li class="recipe-metadata servings">
+              <span class="yield" data-recipe-base-serving="$servings.value$" data-recipe-unit="$servings.unit$">$servings.value$ $servings.unit$</span>
             </li>
             $endfor$$endif$
             $if(time)$$for(time)$
-            <li class="time-$time.group$ icon-$time.group$">
+            <li class="recipe-metadata time-$time.group$">
               $if(time.list)$$for(time.list)$
               <span>$time.list.value$ $time.list.unit$</span>
               $endfor$$endif$
             </li>
             $endfor$$endif$
             $if(difficulty)$
-            <li class="icon-level">
+            <li class="recipe-metadata difficulty">
               <span>$difficulty$</span>
             </li>
             $endif$
@@ -78,8 +161,16 @@
       <!-- End of technical infos -->
       <div class="row">
         <!-- Ingredients -->
-        <div class="small-12 large-4 columns recipe_ingredients">
-          <h3 class="titleBackGrey mb0 recipe-section-heading">Ingredienser</h3>
+        <div class="small-12 medium-7 large-5 columns recipe_ingredients">
+          <h3 class="titleBackGrey mb0 recipe-section-heading recipe-ingredients-heading">
+            <span>Ingredienser</span>
+            $if(servings)$
+            <div class="recipe-portion-controls" role="group" aria-label="Antal portioner">
+              <button class="recipe-portion-button recipe-portion-minus" type="button" aria-label="Færre portioner">−</button>
+              <button class="recipe-portion-button recipe-portion-plus" type="button" aria-label="Flere portioner">+</button>
+            </div>
+            $endif$
+          </h3>
           $if(ingredients)$
           <ul>
             $for(ingredients)$
@@ -90,9 +181,8 @@
                 $for(ingredients.list)$
                 <li>
                   <button class="recipe-ingredient-toggle" type="button" aria-pressed="false">
-                    <span>$ingredients.list.name$</span>
-                    $if(ingredients.list.amount)$<span>: $ingredients.list.amount$ $if(ingredients.list.unit)$$ingredients.list.unit$$endif$</span>$endif$
-                    $if(ingredients.list.notes)$<span>$ingredients.list.notes$</span>$endif$
+                    <span>$ingredients.list.name$$if(ingredients.list.notes)$ $ingredients.list.notes$$endif$</span>
+                    $if(ingredients.list.amount)$<span class="recipe-ingredient-quantity" data-recipe-base-amount="$ingredients.list.amount$" data-recipe-unit="$ingredients.list.unit$">$ingredients.list.amount$ $if(ingredients.list.unit)$$ingredients.list.unit$$endif$</span>$endif$
                   </button>
                 </li>
                 $endfor$
@@ -102,9 +192,8 @@
             $for(ingredients.list)$
             <li>
               <button class="recipe-ingredient-toggle" type="button" aria-pressed="false">
-                <span>$ingredients.list.name$</span>
-                $if(ingredients.list.amount)$<span>: $ingredients.list.amount$ $if(ingredients.list.unit)$$ingredients.list.unit$$endif$</span>$endif$
-                $if(ingredients.list.notes)$<span>$ingredients.list.notes$</span>$endif$
+                <span>$ingredients.list.name$$if(ingredients.list.notes)$ $ingredients.list.notes$$endif$</span>
+                $if(ingredients.list.amount)$<span class="recipe-ingredient-quantity" data-recipe-base-amount="$ingredients.list.amount$" data-recipe-unit="$ingredients.list.unit$">$ingredients.list.amount$ $if(ingredients.list.unit)$$ingredients.list.unit$$endif$</span>$endif$
               </button>
             </li>
             $endfor$
@@ -115,7 +204,7 @@
         </div>
         <!-- End of ingredients -->
         <!-- Instructions -->
-        <div class="small-12 large-8 columns">
+        <div class="small-12 medium-5 large-7 columns">
           $if(instructions)$
           <div id="preparation">
             <h3 class="titleBackGrey mb5 recipe-section-heading">Instruktioner</h3>
@@ -145,6 +234,63 @@
     </article>
   </main>
   <script>
+    (function () {
+      var yieldElement = document.querySelector(".yield");
+      var minusButton = document.querySelector(".recipe-portion-minus");
+      var plusButton = document.querySelector(".recipe-portion-plus");
+
+      if (!yieldElement || !minusButton || !plusButton) {
+        return;
+      }
+
+      var baseServing = Number(String(yieldElement.dataset.recipeBaseServing).replace(",", "."));
+      var servingUnit = yieldElement.dataset.recipeUnit || "";
+      var currentServing = baseServing;
+
+      function formatAmount(value) {
+        var rounded = Math.round((value + Number.EPSILON) * 100) / 100;
+        if (Number.isInteger(rounded)) {
+          return String(rounded);
+        }
+        var fixed = rounded.toFixed(2);
+        if (fixed.slice(-2) === "00") {
+          return fixed.slice(0, -3);
+        }
+        if (fixed.slice(-1) === "0") {
+          return fixed.slice(0, -1);
+        }
+        return fixed;
+      }
+
+      function updateRecipe() {
+        yieldElement.textContent = formatAmount(currentServing) + (servingUnit ? " " + servingUnit : "");
+        minusButton.disabled = currentServing <= 1;
+
+        var ratio = currentServing / baseServing;
+        document.querySelectorAll(".recipe-ingredient-quantity").forEach(function (quantity) {
+          var baseAmount = Number(String(quantity.dataset.recipeBaseAmount).replace(",", "."));
+          var unit = quantity.dataset.recipeUnit || "";
+          if (Number.isFinite(baseAmount)) {
+            quantity.textContent = formatAmount(baseAmount * ratio) + (unit ? " " + unit : "");
+          }
+        });
+      }
+
+      minusButton.addEventListener("click", function () {
+        if (currentServing > 1) {
+          currentServing -= 1;
+          updateRecipe();
+        }
+      });
+
+      plusButton.addEventListener("click", function () {
+        currentServing += 1;
+        updateRecipe();
+      });
+
+      updateRecipe();
+    })();
+
     document.querySelectorAll(".recipe-ingredient-group-toggle").forEach(function (groupToggle) {
       groupToggle.addEventListener("click", function () {
         var group = groupToggle.closest(".recipe-ingredient-group");

@@ -173,3 +173,50 @@
   font-size: 1rem;
   margin-bottom: 1.25rem;
 }
+
+:root {
+  --recipe-accent: #a64f49;
+  --recipe-accent-hover: #843e39;
+  --recipe-border: #d6d6d6;
+  --recipe-blush: #f6e8e7;
+}
+
+#quarto-margin-sidebar.category-layout-top .category {
+  border-color: var(--recipe-border);
+}
+
+#quarto-margin-sidebar.category-layout-top .category:hover,
+#quarto-margin-sidebar.category-layout-top .category.active {
+  border-color: var(--recipe-accent);
+  background-color: var(--recipe-blush);
+  color: var(--recipe-accent-hover);
+}
+
+#listing-listing .listing-actions-group .form-select:focus,
+#listing-listing .listing-actions-group .form-control:focus {
+  border-color: var(--recipe-accent);
+  box-shadow: 0 0 0 0.2rem rgba(166, 79, 73, 0.16);
+}
+
+#listing-listing .listing-actions-group .form-select,
+#listing-listing .listing-actions-group .form-control {
+  border-color: var(--recipe-border);
+}
+
+#listing-pagination .page-link {
+  color: var(--recipe-accent);
+}
+
+#listing-pagination .page-item.active .page-link {
+  border-color: var(--recipe-accent);
+  background-color: var(--recipe-accent);
+  color: #ffffff;
+}
+
+a {
+  color: var(--recipe-accent);
+}
+
+a:hover {
+  color: var(--recipe-accent-hover);
+}
