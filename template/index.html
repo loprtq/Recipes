@@ -7,6 +7,34 @@
   $for(css)$
   <link rel="stylesheet" type="text/css" href="$css$">
   $endfor$
+  <style>
+    .recipe-ingredient-toggle,
+    .recipe-ingredient-group-toggle {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      background: none;
+      line-height: inherit;
+      text-align: left;
+    }
+
+    .recipe-ingredient-toggle {
+      color: inherit;
+      font: inherit;
+    }
+
+    .recipe-ingredient-toggle[aria-pressed="true"] {
+      color: #777;
+      text-decoration: line-through;
+    }
+
+    .recipe-ingredient-toggle:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 2px;
+    }
+  </style>
 </head>
 <body class="print">
   <main class="row backwhite">
@@ -57,13 +85,15 @@
             $for(ingredients)$
             $if(ingredients.group)$
             <li class="recipe-ingredient-group">
-              <span class="recipe-ingredient-group-title">$ingredients.group$</span>
+              <button class="recipe-ingredient-group-title recipe-ingredient-group-toggle" type="button" aria-pressed="false">$ingredients.group$</button>
               <ul class="recipe-ingredient-list">
                 $for(ingredients.list)$
                 <li>
-                  <span>$ingredients.list.name$</span>
-                  $if(ingredients.list.amount)$<span>: $ingredients.list.amount$ $if(ingredients.list.unit)$$ingredients.list.unit$$endif$</span>$endif$
-                  $if(ingredients.list.notes)$<span>$ingredients.list.notes$</span>$endif$
+                  <button class="recipe-ingredient-toggle" type="button" aria-pressed="false">
+                    <span>$ingredients.list.name$</span>
+                    $if(ingredients.list.amount)$<span>: $ingredients.list.amount$ $if(ingredients.list.unit)$$ingredients.list.unit$$endif$</span>$endif$
+                    $if(ingredients.list.notes)$<span>$ingredients.list.notes$</span>$endif$
+                  </button>
                 </li>
                 $endfor$
               </ul>
@@ -71,9 +101,11 @@
             $else$
             $for(ingredients.list)$
             <li>
-              <span>$ingredients.list.name$</span>
-              $if(ingredients.list.amount)$<span>: $ingredients.list.amount$ $if(ingredients.list.unit)$$ingredients.list.unit$$endif$</span>$endif$
-              $if(ingredients.list.notes)$<span>$ingredients.list.notes$</span>$endif$
+              <button class="recipe-ingredient-toggle" type="button" aria-pressed="false">
+                <span>$ingredients.list.name$</span>
+                $if(ingredients.list.amount)$<span>: $ingredients.list.amount$ $if(ingredients.list.unit)$$ingredients.list.unit$$endif$</span>$endif$
+                $if(ingredients.list.notes)$<span>$ingredients.list.notes$</span>$endif$
+              </button>
             </li>
             $endfor$
             $endif$
@@ -167,6 +199,41 @@
 
       acquireWakeLock();
     })();
+
+    document.querySelectorAll(".recipe-ingredient-group-toggle").forEach(function (groupToggle) {
+      groupToggle.addEventListener("click", function () {
+        var group = groupToggle.closest(".recipe-ingredient-group");
+        var ingredients = Array.from(group.querySelectorAll(".recipe-ingredient-toggle"));
+        var shouldStrikeOut = ingredients.some(function (ingredient) {
+          return ingredient.getAttribute("aria-pressed") !== "true";
+        });
+
+        ingredients.forEach(function (ingredient) {
+          ingredient.setAttribute("aria-pressed", shouldStrikeOut);
+        });
+        groupToggle.setAttribute("aria-pressed", shouldStrikeOut);
+      });
+    });
+
+    document.querySelectorAll(".recipe-ingredient-toggle").forEach(function (ingredient) {
+      ingredient.addEventListener("click", function () {
+        var isPressed = ingredient.getAttribute("aria-pressed") !== "true";
+        ingredient.setAttribute(
+          "aria-pressed",
+          isPressed
+        );
+
+        var group = ingredient.closest(".recipe-ingredient-group");
+        if (group) {
+          var ingredients = Array.from(group.querySelectorAll(".recipe-ingredient-toggle"));
+          var groupToggle = group.querySelector(".recipe-ingredient-group-toggle");
+          var allPressed = ingredients.every(function (groupIngredient) {
+            return groupIngredient.getAttribute("aria-pressed") === "true";
+          });
+          groupToggle.setAttribute("aria-pressed", allPressed);
+        }
+      });
+    });
   </script>
 </body>
 </html>
