@@ -1,0 +1,93 @@
+---
+format:
+  html:
+    theme: none
+    template: ../template/index.html
+    css: ../template/index.css
+
+title: Boller i karry
+categories: [Hovedretter]
+course: Hovedret
+cuisine: Dansk
+keyword: kødboller, karry, ris
+difficulty: Nem
+time:
+  - group: Prep
+    list:
+      - value: 20
+        unit: minutter
+  - group: Cook
+    list:
+      - value: 30
+        unit: minutter
+servings:
+  - value: 4
+    unit: portioner
+summary: Klassiske danske kødboller i en mild karrysauce, serveret med ris og æble.
+ingredients:
+  - group: Kødboller
+    list:
+      - amount: 500
+        unit: g
+        name: Hakket kalv og svinekød
+      - amount: 1
+        unit: stk
+        name: Æg
+      - amount: 1
+        unit: dl
+        name: Mælk
+      - amount: 2
+        unit: spsk
+        name: Hvedemel
+      - amount: 1
+        unit: tsk
+        name: Salt
+      - amount: 1
+        unit: nip
+        name: Peber
+  - group: Til kogning
+    list:
+      - amount: 1,5
+        unit: L
+        name: Vand
+      - amount: 2
+        unit: spsk
+        name: Salt
+  - group: Karrysauce
+    list:
+      - amount: 2
+        unit: spsk
+        name: Smør
+      - amount: 2
+        unit: spsk
+        name: Hvedemel
+      - amount: 3
+        unit: dl
+        name: Kogevand fra kødbollerne
+      - amount: 1
+        unit: dl
+        name: Fløde
+      - amount: 1
+        unit: spsk
+        name: Karry
+      - amount: 1
+        unit: nip
+        name: Salt og peber
+  - group: Til servering
+    list:
+      - amount: 1
+        unit: portion
+        name: Ris
+      - amount: 1
+        unit: stk
+        name: Æble
+instructions:
+  - list:
+      - Bland kødet med æg, mælk, mel, salt og peber, og lad farsen hvile 5-10 minutter
+      - Form farsen til små kødboller
+      - Bring vand og salt i kog, og kog kødbollerne i 8-10 minutter. Gem kogevandet til saucen
+      - Smelt smørret til saucen, og rist melet og karrypulveret i 1-2 minutter
+      - Tilsæt kogevandet fra kødbollerne lidt ad gangen under omrøring, og lad saucen simre 5-10 minutter
+      - Tilsæt fløden, og smag saucen til med salt og peber
+      - Vend kødbollerne i saucen, og server med ris og æblebåde
+---

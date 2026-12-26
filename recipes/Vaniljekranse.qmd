@@ -1,0 +1,60 @@
+---
+format:
+  html:
+    theme: none
+    template: ../template/index.html
+    css: ../template/index.css
+
+title: Vaniljekranse
+categories: [Småkager og kager]
+course: Dessert
+cuisine: Dansk
+keyword: vaniljekranse, småkager, jul
+difficulty: Middel
+time:
+  - group: Prep
+    list:
+      - value: 20
+        unit: minutter
+  - group: Cook
+    list:
+      - value: 12
+        unit: minutter
+servings:
+  - value: 30
+    unit: småkager
+summary: Sprøde småkager med vanilje, mandler og et småt tilslag af grovvalset mel.
+ingredients:
+  - amount: 90
+    unit: g
+    name: Rørsukker
+  - amount: 4
+    unit: tsk
+    name: Vaniljesukker
+  - amount: ¼
+    unit: tsk
+    name: Salt
+  - amount: 100
+    unit: g
+    name: Smør
+  - amount: 1
+    unit: stk
+    name: Æg
+  - amount: 150
+    unit: g
+    name: Sigtet speltmel
+  - amount: 100
+    unit: g
+    name: Mandelmel
+  - amount: 25
+    unit: g
+    name: Grovvalset speltmel
+instructions:
+  - list:
+      - Pisk sukker, vaniljesukker, salt og blødgjort smør til en let creme
+      - Pisk ægget i
+      - Bland speltmel, mandelmel og grovvalset speltmel i dejen
+      - Lad dejen hvile ca. 5-10 minutter, så den kan samle sig
+      - Form dejen i små kranse eller stænger på bagepapir
+      - Bag ved 170 °C i ca. 12-14 minutter. Den nederste bagning bør være svag, og kagerne må ikke brunes for kraftigt
+---

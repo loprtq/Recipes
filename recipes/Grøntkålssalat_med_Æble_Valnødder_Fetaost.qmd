@@ -1,0 +1,82 @@
+---
+format:
+  html:
+    theme: none
+    template: ../template/index.html
+    css: ../template/index.css
+
+title: Grøntkålssalat med æble og valnødder
+categories: [Salater og kolde retter]
+course: Tilbehør
+cuisine: Italiensk
+keyword: grøntkål, æble, valnødder, fetaost
+difficulty: Nem
+time:
+  - group: Prep
+    list:
+      - value: 20
+        unit: minutter
+  - group: Cook
+    list:
+      - value: 0
+        unit: minutter
+servings:
+  - value: 1
+    unit: portion
+summary: Kold grøntkålssalat med æble, valnødder, fetaost og valgfri diverse.
+ingredients:
+  - group: Grøntkål
+    list:
+      - amount: 150
+        unit: g
+        name: Grøntkål
+      - amount: 50
+        unit: g
+        name: Valnødder
+      - amount: 100
+        unit: g
+        name: Fetaost
+      - amount: 1
+        unit: stk
+        name: Æble
+  - group: Dressing
+    list:
+      - amount: 3
+        unit: spsk
+        name: Olie
+      - amount: 1.5
+        unit: spsk
+        name: Æblecidereddike
+      - amount: 2
+        unit: spsk
+        name: Honning
+        notes: (flydende)
+      - amount: 1
+        unit: tsk
+        name: Dijonsennep
+  - group: Valgfrit tilbehør
+    list:
+      - amount: 50
+        unit: g
+        name: Tørrede tranebær
+      - amount: 50
+        unit: g
+        name: Tørrede abrikoser
+      - amount: 50
+        unit: g
+        name: Mandler
+      - amount: 0.5
+        unit: stk
+        name: Granatæble
+        notes: (kernerne)
+
+instructions:
+  - list:
+      - Skyl grøntkålen grundigt, og fjern de grove stængler
+      - Hak grøntkålen groft, hvis det er nødvendigt, og kom det i en skål
+      - Hak valnødderne groft, og kom dem i skålen
+      - Skær æblet i små tern, og kom dem i skålen
+      - Skær fetaosten i tern, vend det meste i salaten, og pynt med resten
+      - Lav dressingen ved at blande ingredienserne, og hæld den over salaten, eller behold den til servering
+      - Tilsæt eventuelt valgfrit tilbehør, og server
+---
